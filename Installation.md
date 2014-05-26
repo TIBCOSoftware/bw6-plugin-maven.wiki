@@ -10,8 +10,11 @@ a. Run following from Terminal/Prompt
 ### 2. Download the Repository as Zip.
 
 a. Navigate to _https://github.com/TIBCOSoftware/bw6-plugin-maven_
+
 b. Download the Contents as Zip file using the "Download ZIP" link.
+
 c. Extract the Contents to a Local folder.
+
 
 ## Prerequisites
 
