@@ -28,9 +28,9 @@ Java 1.7 or higher should be installed.
 JAVA_HOME should be set.
 java executable should be available in the Path.
 
-**3. BW 6.x should be installed. **
+**3. BW 6.x should be installed.**
 
-**4. Apache Ant **
+**4. Apache Ant**
 This is optional
  
 ### Installation
