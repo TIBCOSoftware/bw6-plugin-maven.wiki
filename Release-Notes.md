@@ -1,0 +1,13 @@
+## V-1.2.0
+### Enhancements:
+* [#19](https://github.com/TIBCOSoftware/bw6-plugin-maven/pull/19) - Some improvements to get bwinstall process working on remote
+    1. With these fixes, the plugin is now able to install the EAR on remote BW instances.
+    2. Improved version numbers by fixing instances where a trailing '.' character was appended to version numbers.
+* [#22](https://github.com/TIBCOSoftware/bw6-plugin-maven/pull/22) - Generate different profiles in pom file, Manifest Version update
+    1. Generate different profiles in pom file.
+    2. New functionality Manifest Version update with maven version.
+    3. New functionality of backing up EAR before deployment.
+* [#46](https://github.com/TIBCOSoftware/bw6-plugin-maven/issues/46) - Capability to provide agent username & password for secured BWAgent
+
+### Bug Fixes:
+* [#13](https://github.com/TIBCOSoftware/bw6-plugin-maven/issues/13) - Maven plugin for BW6.3 sets the application version of the Shared Module instead of the Application
