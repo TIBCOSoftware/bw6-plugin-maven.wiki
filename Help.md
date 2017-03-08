@@ -1,11 +1,27 @@
 Welcome to the bw6-plugin-maven wiki!
 
-mvn com.tibco.plugins:bw6-maven-plugin:help
+`mvn com.tibco.plugins:bw6-maven-plugin:help`
 
-mvn bw6maven:help -Ddetail=true -Dgoal=bwinstall
+`mvn com.tibco.plugins:bw6-maven-plugin:help -Ddetail=true -Dgoal=bwinstall`
 
 Available parameters:
 
-agentHost - agentPort - appNode - appNodeDesc - appSpace - appSpaceDesc - deploymentConfigfile - deployToAdmin domain - domainDesc - httpPort - osgiPort - outputDirectory - profile - projectBasedir - redeploy
+agentAuth / agentHost / agentPassword / agentPort / agentSSL / agentUsername / appNode / appNodeDesc / appSpace / appSpaceDesc / backup / backupLocation / deploymentConfigfile / deployToAdmin / domain / domainDesc / httpPort / keyPassword / keyPath / osgiPort / outputDirectory / profile / projectBasedir / redeploy / trustPassword / trustPath
 
-mvn com.tibco.plugins:bw6-maven-plugin:bwintall
+`mvn com.tibco.plugins:bw6-maven-plugin:bwintall`
+
+
+`mvn com.tibco.plugins:bw6-maven-plugin:help -Ddetail=true -Dgoal=bwcompile`
+
+
+`mvn com.tibco.plugins:bw6-maven-plugin:bwcompile`
+
+`mvn com.tibco.plugins:bw6-maven-plugin:help -Ddetail=true -Dgoal=bwear`
+    outputDirectory / projectBasedir
+
+`mvn com.tibco.plugins:bw6-maven-plugin:bwear`
+
+`mvn com.tibco.plugins:bw6-maven-plugin:help -Ddetail=true -Dgoal=bwmodule`
+    archiveConfiguration / classesDirectory( Required: Yes ) /  outputDirectory (Required: Yes) /projectBasedir
+
+`mvn com.tibco.plugins:bw6-maven-plugin:bwmodule`
