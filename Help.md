@@ -17,6 +17,7 @@ agentAuth / agentHost / agentPassword / agentPort / agentSSL / agentUsername / a
 `mvn com.tibco.plugins:bw6-maven-plugin:bwcompile`
 
 `mvn com.tibco.plugins:bw6-maven-plugin:help -Ddetail=true -Dgoal=bwear`
+
 Available parameters:
 
     outputDirectory / projectBasedir
@@ -24,6 +25,7 @@ Available parameters:
 `mvn com.tibco.plugins:bw6-maven-plugin:bwear`
 
 `mvn com.tibco.plugins:bw6-maven-plugin:help -Ddetail=true -Dgoal=bwmodule`
+
 Available parameters:
 
     archiveConfiguration / classesDirectory( Required: Yes ) /  outputDirectory (Required: Yes) /projectBasedir
