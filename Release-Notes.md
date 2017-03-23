@@ -1,3 +1,8 @@
+## V-1.2.1
+### Bug Fixes:
+* [#71](https://github.com/TIBCOSoftware/bw6-plugin-maven/issues/71) - During application deployment in BW6, getting Exception: com.tibco.bw.maven.plugin.admin.client.ClientException: null: TIBCO-BW-ADMIN-500000: null (500)
+
+
 ## V-1.2.0
 ### Enhancements:
 * [#19](https://github.com/TIBCOSoftware/bw6-plugin-maven/pull/19) - Some improvements to get bwinstall process working on remote
