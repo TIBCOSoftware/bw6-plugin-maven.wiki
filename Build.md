@@ -1,3 +1,5 @@
+## Build Steps:
+
 Currently the process of creating the installer is a manual process, which is described below.
 Follow the steps mentioned below to build and create a installer zip file for release and distribution:
 
@@ -17,3 +19,33 @@ Follow the steps mentioned below to build and create a installer zip file for re
 8. At location \Installer\TIB_BW_Maven_Plugin_1.1.0\config\, delete the old 'bw6-maven-plugin.zip' and create a new zip file from location: \Installer\TIB_BW_Maven_Plugin_1.1.0\config\bw6-maven-plugin\. Then delete directory 'bw6-maven-plugin'.
 9. At location: \Installer\, delete the old TIB_BW_Maven_Plugin_1.1.0.zip and create a new zip file from \Installer\TIB_BW_Maven_Plugin_1.1.0\.
 10. Now you have the latest bw6-plugin-maven installer TIB_BW_Maven_Plugin_1.1.0.zip.
+
+## Version Upgrade:
+While upgrading the version, change the version in following places:
+
+**Project: bw6.studio.maven.feature**
+* feature.xml
+	`version="1.2.1.qualifier"  [2 places]`
+* category.xml
+	`url="features/bw6.studio.maven.feature_1.2.1.qualifier.jar"`
+        `version="1.2.1.qualifier`
+
+**Project: bw6.studio.maven.plugin**
+* MANIFEST.MF
+        `Bundle-Version: 1.2.1.qualifier`
+* AbstractPOMBuilder.java
+        `plugin.setVersion("1.2.1");`
+
+**Project: bw6-maven-plugin**
+* pom.xml
+        `<version>1.2.1</version>`
+
+**Inside Installer:**
+* build.xml
+	`repo="jar:file:///${project.dir}/config/bw6.studio.maven.feature_1.2.1.zip!/"`
+* config / bw6-maven-plugin.zip / install.bat
+	`-Dfile=bw6-maven-plugin-1.2.1.jar`
+* config / bw6-maven-plugin.zip / install.sh
+	`-Dfile=bw6-maven-plugin-1.2.1.jar`
+* config / bw6-maven-plugin.zip / pom.xml
+	`<version>1.2.1</version>`
