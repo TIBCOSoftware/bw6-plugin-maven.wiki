@@ -1,3 +1,15 @@
+## V-1.2.2
+### Enhancements:
+* [#75](https://github.com/TIBCOSoftware/bw6-plugin-maven/pull/75) - Update to support maven full versioning (without qualifier) 
+* [#80](https://github.com/TIBCOSoftware/bw6-plugin-maven/pull/80) - Use manifest.mf from maven's $(project.basedir) instead of the 1st <packaging:module> in tibco.xml 
+* [#85](https://github.com/TIBCOSoftware/bw6-plugin-maven/pull/85) - Add MojoExecutionException in case the deploy is not successful 
+
+### Bug Fixes:
+* [#64](https://github.com/TIBCOSoftware/bw6-plugin-maven/issues/64) - Problem with the new "Manifest Version update with maven version" feature 
+* [#72](https://github.com/TIBCOSoftware/bw6-plugin-maven/issues/72) - Error installing on BW6.3.5 due to incorrect 
+* [#84](https://github.com/TIBCOSoftware/bw6-plugin-maven/issues/84) - Exception propagation 
+
+
 ## V-1.2.1
 ### Bug Fixes:
 * [#71](https://github.com/TIBCOSoftware/bw6-plugin-maven/issues/71) - During application deployment in BW6, getting Exception: com.tibco.bw.maven.plugin.admin.client.ClientException: null: TIBCO-BW-ADMIN-500000: null (500)
