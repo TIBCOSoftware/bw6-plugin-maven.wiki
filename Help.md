@@ -8,7 +8,7 @@ Available parameters:
 
 agentAuth / agentHost / agentPassword / agentPort / agentSSL / agentUsername / appNode / appNodeDesc / appSpace / appSpaceDesc / backup / backupLocation / deploymentConfigfile / deployToAdmin / domain / domainDesc / httpPort / keyPassword / keyPath / osgiPort / outputDirectory / profile / projectBasedir / redeploy / trustPassword / trustPath
 
-`mvn com.tibco.plugins:bw6-maven-plugin:bwintall`
+`mvn com.tibco.plugins:bw6-maven-plugin:bwinstall`
 
 
 `mvn com.tibco.plugins:bw6-maven-plugin:help -Ddetail=true -Dgoal=bwcompile`
