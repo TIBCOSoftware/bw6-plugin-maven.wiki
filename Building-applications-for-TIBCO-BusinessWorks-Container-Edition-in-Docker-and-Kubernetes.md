@@ -17,7 +17,7 @@ Starting from version 2.0.0 of the BW6 Maven Plugin , the Fabric8 Maven Plugin u
 * initialize fabric8:apply
 
 
-For versions 2.x.x (2.0.0 and later):
+**For versions 2.x.x (2.0.0 and later)**
 
 During the POM Generation phase:  Provide the deployment/service/HPA YAML files, select checkbox 'Provide the YML Resources', and provide the location in your machine where the files are stored.
 
