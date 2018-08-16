@@ -6,32 +6,32 @@ Starting from version 2.0.0 of the BW6 Maven Plugin , the Fabric8 Maven Plugin u
 
 **For versions 1.x.x of BW6 maven plugin**
 
-•	clean package initialize docker:build
+* clean package initialize docker:build
 
-•	initialize docker:start
+* initialize docker:start
 
-•	initialize docker:push (before push make sure you generate token and authorize your docker host for GCP repo, follow the steps described below for docker login)
+* initialize docker:push (before push make sure you generate token and authorize your docker host for GCP repo, follow the steps described below for docker login)
 
-•	initialize fabric8:json
+* initialize fabric8:json
 
-•	initialize fabric8:apply
+* initialize fabric8:apply
 
 
 For versions 2.x.x (2.0.0 and later):
 
 During the POM Generation phase:  Provide the deployment/service/HPA YAML files, select checkbox 'Provide the YML Resources', and provide the location in your machine where the files are stored.
 
-•	clean package initialize docker:build
+* clean package initialize docker:build
 
-•	initialize docker:start
+* initialize docker:start
 
-•	initialize docker:push (before push make sure you generate token and authorize your docker host for GCP repo, follow the steps described below for docker login)
+* initialize docker:push (before push make sure you generate token and authorize your docker host for GCP repo, follow the steps described below for docker login)
 
-•	com.tibco.plugins:bw6-maven-plugin:bwfabric8json    
+* com.tibco.plugins:bw6-maven-plugin:bwfabric8json    
 
-•	initialize fabric8:resource
+* initialize fabric8:resource
 
-•	initialize fabric8:apply
+* initialize fabric8:apply
 
 
 **DOCKER AUTHORIZATION FOR GCP DOCKER REPO BEFORE TRYING DOCKER:PUSH**
