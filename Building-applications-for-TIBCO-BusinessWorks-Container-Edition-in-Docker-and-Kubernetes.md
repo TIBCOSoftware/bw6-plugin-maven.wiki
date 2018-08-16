@@ -1,10 +1,10 @@
 Starting from version 2.0.0 of the BW6 Maven Plugin , the Fabric8 Maven Plugin used for the maven build process has been upgraded from version 2.2.102 to version 3.5.41. Docker Maven Plugin used with Fabric8 has been upgraded from version 0.14.2 to version 0.26.1. The upgraded versions of these plugins allows users to write partial Kubernetes or Openshift YAML files so deployments/services/hpa could be predefined.
 
 
-STEPS FOR THE MAVEN BUILD PROCESS FOR DOCKER AND KUBERNETES
+**STEPS FOR THE MAVEN BUILD PROCESS FOR DOCKER AND KUBERNETES**
 
 
-For versions 1.x.x of BW6 maven plugin (before version 2.0.0):
+**For versions 1.x.x of BW6 maven plugin**
 
 •	clean package initialize docker:build
 
@@ -19,7 +19,7 @@ For versions 1.x.x of BW6 maven plugin (before version 2.0.0):
 
 For versions 2.x.x (2.0.0 and later):
 
-During the POM Generation phase:  To provide the deployment/service/HPA YAML files, select checkbox 'Provide the YML Resources', and provide the location in your machine where the files are stored.
+During the POM Generation phase:  Provide the deployment/service/HPA YAML files, select checkbox 'Provide the YML Resources', and provide the location in your machine where the files are stored.
 
 •	clean package initialize docker:build
 
@@ -34,7 +34,7 @@ During the POM Generation phase:  To provide the deployment/service/HPA YAML fil
 •	initialize fabric8:apply
 
 
-DOCKER AUTHORIZATION FOR GCP DOCKER REPO BEFORE TRYING DOCKER:PUSH
+**DOCKER AUTHORIZATION FOR GCP DOCKER REPO BEFORE TRYING DOCKER:PUSH**
 
 --- Windows --- gcloud auth print-access-token docker login -u _token -p "your token" https://gcr.io
 
