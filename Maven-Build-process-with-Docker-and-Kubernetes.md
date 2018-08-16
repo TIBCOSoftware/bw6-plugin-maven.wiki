@@ -1,0 +1,39 @@
+Starting from version 2.0.0 of the BW6 Maven Plugin , the Fabric8 Maven Plugin used for the maven build process has been upgraded from version 2.2.102 to version 3.5.41. Docker Maven Plugin used with Fabric8 has been upgraded from version 0.14.2 to version 0.26.1. The upgraded versions of these plugins allows users to write partial Kubernetes or Openshift YAML files so deployments/services/hpa could be predefined.
+
+
+STEPS FOR THE MAVEN BUILD PROCESS FOR DOCKER AND KUBERNETES
+
+
+For versions 1.x.x of BW6 maven plugin (before version 2.0.0):
+
+•	clean package initialize docker:build
+
+•	initialize docker:start
+
+•	initialize docker:push (before push make sure you generate token and authorize your docker host for GCP repo, follow the steps described below for docker login)
+
+•	initialize fabric8:json
+
+•	initialize fabric8:apply
+
+
+For versions 2.x.x (2.0.0 and later):
+
+•	clean package initialize docker:build
+
+•	initialize docker:start
+
+•	initialize docker:push (before push make sure you generate token and authorize your docker host for GCP repo, follow the steps described below for docker login)
+
+•	com.tibco.plugins:bw6-maven-plugin:bwfabric8json
+
+•	initialize fabric8:resource
+
+•	initialize fabric8:apply
+
+
+DOCKER AUTHORIZATION FOR GCP DOCKER REPO BEFORE TRYING DOCKER:PUSH
+
+--- Windows --- gcloud auth print-access-token docker login -u _token -p "your token" https://gcr.io
+
+--- Linux/OSX ---- docker login -u _token -p "$(gcloud auth print-access-token)" https://gcr.io
