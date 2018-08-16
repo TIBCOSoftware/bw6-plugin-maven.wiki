@@ -19,13 +19,15 @@ For versions 1.x.x of BW6 maven plugin (before version 2.0.0):
 
 For versions 2.x.x (2.0.0 and later):
 
+During the POM Generation phase:  To provide the deployment/service/HPA YAML files, select checkbox 'Provide the YML Resources', and provide the location in your machine where the files are stored.
+
 •	clean package initialize docker:build
 
 •	initialize docker:start
 
 •	initialize docker:push (before push make sure you generate token and authorize your docker host for GCP repo, follow the steps described below for docker login)
 
-•	com.tibco.plugins:bw6-maven-plugin:bwfabric8json
+•	com.tibco.plugins:bw6-maven-plugin:bwfabric8json    
 
 •	initialize fabric8:resource
 
