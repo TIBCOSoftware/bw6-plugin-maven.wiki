@@ -1,4 +1,17 @@
-Starting from version 2.0.0 of the BW6 Maven Plugin , the Fabric8 Maven Plugin used for the maven build process has been upgraded from version 2.2.102 to version 3.5.41. Docker Maven Plugin used with Fabric8 has been upgraded from version 0.14.2 to version 0.26.1. The upgraded versions of these plugins allows users to write partial Kubernetes or Openshift YAML files so deployments/services/hpa could be predefined.
+Starting from version 2.0.0 of the BW6 Maven Plugin , the Fabric8 Maven Plugin used for the maven build process for Docker and Kubernetes/Openhsift has been upgraded from version 2.2.102 to version 3.5.41. Docker Maven Plugin used with Fabric8 has been upgraded from version 0.14.2 to version 0.26.1. The upgraded versions of these plugins allows users to write partial Kubernetes or Openshift YAML files so deployments/services/hpa could be predefined.
+
+**POM GENERATION**
+
+The following screen will appear if Docker is selected as deployment option during POM Generation.
+
+![Alt text](C:\Users\sdasgupt\Pictures\DOCKER.jpg "Docker Deployment")
+
+On selecting the further option for Kubernetes platform, the following screen appears :
+
+![Alt text](C:\Users\sdasgupt\Pictures\K8S1.jpg "Kubernetes Platform") 
+
+Configure the options as required for your project.
+
 
 
 **STEPS FOR THE MAVEN BUILD PROCESS FOR DOCKER AND KUBERNETES**
