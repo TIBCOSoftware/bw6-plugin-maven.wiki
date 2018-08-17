@@ -32,7 +32,7 @@ Configure the options as required for your project.
 
 **For versions 1.x.x of BW6 maven plugin**
 
-* clean package initialize docker:build (During docker build, tag the images in the form gcr.io/<project-name>/<image-name> for Kubernetes).
+* clean package initialize docker:build (During docker build, tag the images in the form gcr.io/project-name/image-name for Kubernetes).
 
 * initialize docker:start
 
@@ -49,13 +49,13 @@ Before push make sure you generate token and authorize your docker host for GCP 
 
 During the POM Generation phase:  Provide the deployment/service/HPA YAML files, select checkbox 'Provide the YML Resources', and provide the location in your machine where the files are stored.
 
-* clean package initialize docker:build (During docker build, tag the images in the form gcr.io/<project-name>/<image-name> for Kubernetes and <REGISTRY-SERVICE-IP>:5000/<project-name>/<image-name> for Openshift).
+* clean package initialize docker:build (During docker build, tag the images in the form gcr.io/project-name/image-name for Kubernetes and REGISTRY-SERVICE-IP:5000/project-name/image-name for Openshift).
 
 * initialize docker:start
 
 * initialize docker:push 
 
-For Openshift, execute the command 'docker push <REGISTRY-SERVICE-IP>:5000/<project-name>/<image-name>' from the CLI at the location of the maven application project.
+For Openshift, execute the command 'docker push REGISTRY-SERVICE-IP:5000/project-name/image-name' from the CLI at the location of the maven application project.
 
 Before push make sure you generate token and authorize your docker host for GCP repo for Kubernetes , or a corresponding repository for your Openshift environment. Follow the steps described below for authorization and docker login.
 
@@ -80,10 +80,10 @@ docker login -u _token -p "$(gcloud auth print-access-token)" https://gcr.io
 **For Openshift**
 
 --- Windows ---
-docker login -u $(oc whoami) -p $(oc whoami -t) <REGISTRY-SERVICE-IP>:5000
+docker login -u $(oc whoami) -p $(oc whoami -t) REGISTRY-SERVICE-IP:5000
 
 --- Linux/OSX ----
-docker login -u `oc whoami` -p `oc whoami -t` <REGISTRY-SERVICE-IP>:5000
+docker login -u `oc whoami` -p `oc whoami -t` REGISTRY-SERVICE-IP:5000
 
 ***REFERENCES FOR FABRIC8 AND DOCKER MAVEN PLUGIN***
 
