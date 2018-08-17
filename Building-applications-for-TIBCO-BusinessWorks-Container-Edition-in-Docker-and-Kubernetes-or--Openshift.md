@@ -17,6 +17,15 @@ On selecting the further option for Kubernetes platform, the following screen ap
 Configure the options as required for your project.
 
 
+**PROPERTIES FILES**
+
+* Docker - docker-dev.properties and docker-prod.properties and variable name as docker.property.file
+
+* K8S - k8s-dev.properties and k8s-prod.properties and variable name as k8s.property.file
+
+* For more environments you can manually create copies of one of these properties file and rename it to your environment (eg. docker-qa.properties, k8s-qa.properties etc.). By default, both dev and prod properties are same, and contains values which you have specified from studio pop-up, so you can manually edit these values in properties file for your environment (prod / dev).
+
+
 
 **STEPS FOR THE MAVEN BUILD PROCESS FOR DOCKER AND KUBERNETES**
 
