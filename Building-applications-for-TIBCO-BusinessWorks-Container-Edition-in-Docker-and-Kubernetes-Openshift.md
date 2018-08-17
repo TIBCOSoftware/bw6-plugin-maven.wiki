@@ -58,7 +58,7 @@ Before push make sure you generate token and authorize your docker host for GCP 
 
 **DOCKER AUTHORIZATION BEFORE TRYING DOCKER:PUSH**
 
-**FOR Kubernetes**
+**For Kubernetes**
 
 --- Windows --- 
 gcloud auth print-access-token 
@@ -67,7 +67,7 @@ docker login -u _token -p "your token" https://gcr.io
 --- Linux/OSX ---- 
 docker login -u _token -p "$(gcloud auth print-access-token)" https://gcr.io
 
-**FOR Openshift**
+**For Openshift**
 
 --- Windows ---
 docker login -u $(oc whoami) -p $(oc whoami -t) <REGISTRY-SERVICE-IP>:5000
