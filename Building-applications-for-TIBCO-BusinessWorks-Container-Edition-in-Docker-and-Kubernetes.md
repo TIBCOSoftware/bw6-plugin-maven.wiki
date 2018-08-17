@@ -18,8 +18,6 @@ Configure the options as required for your project.
 
 
 
-
-
 **STEPS FOR THE MAVEN BUILD PROCESS FOR DOCKER AND KUBERNETES**
 
 
