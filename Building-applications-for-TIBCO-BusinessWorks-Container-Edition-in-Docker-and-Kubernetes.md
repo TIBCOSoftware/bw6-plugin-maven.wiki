@@ -4,11 +4,11 @@ Starting from version 2.0.0 of the BW6 Maven Plugin , the Fabric8 Maven Plugin u
 
 The following screen will appear if Docker is selected as deployment option during POM Generation.
 
-![Alt text](C:\Users\sdasgupt\Pictures\DOCKER.jpg "Docker Deployment")
+
 
 On selecting the further option for Kubernetes platform, the following screen appears :
 
-![Alt text](C:\Users\sdasgupt\Pictures\K8S1.jpg "Kubernetes Platform") 
+![Docker Deployment](https://github.com/SonaliDasgupta/ImagesForMavenPlugin/blob/master/DOCKER.jpg)
 
 Configure the options as required for your project.
 
