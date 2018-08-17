@@ -10,7 +10,7 @@ The following screen will appear if Docker is selected as deployment option duri
 
 On selecting the further option for Kubernetes platform, the following screen appears :
 
-![Kubernetes Deployment](https://github.com/SonaliDasgupta/ImagesForMavenPlugin/blob/master/K8S1_updated.jpg)
+![Kubernetes Deployment](https://github.com/SonaliDasgupta/ImagesForMavenPlugin/blob/master/K8S1_updated.png)
 
 
 
