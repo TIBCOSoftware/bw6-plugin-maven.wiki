@@ -84,4 +84,9 @@ docker login -u $(oc whoami) -p $(oc whoami -t) <REGISTRY-SERVICE-IP>:5000
 --- Linux/OSX ----
 docker login -u `oc whoami` -p `oc whoami -t` <REGISTRY-SERVICE-IP>:5000
 
+***REFERENCES FOR FABRIC8 AND DOCKER MAVEN PLUGIN***
+
+* http://fabric8io.github.io/docker-maven-plugin/index.html
+* http://fabric8.io/guide/mavenPlugin.html
+
 
