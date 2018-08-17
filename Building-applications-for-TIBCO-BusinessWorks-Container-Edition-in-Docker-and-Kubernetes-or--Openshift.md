@@ -54,7 +54,8 @@ During the POM Generation phase:  Provide the deployment/service/HPA YAML files,
 * initialize docker:start
 
 * initialize docker:push 
-For Openshift, executing the command 'docker push <REGISTRY-SERVICE-IP>:5000/<project-name>/<image-name>' from the CLI is suggested.
+
+For Openshift, execute the command 'docker push <REGISTRY-SERVICE-IP>:5000/<project-name>/<image-name>' from the CLI at the location of the maven application project.
 
 Before push make sure you generate token and authorize your docker host for GCP repo for Kubernetes , or a corresponding repository for your Openshift environment. Follow the steps described below for authorization and docker login.
 
