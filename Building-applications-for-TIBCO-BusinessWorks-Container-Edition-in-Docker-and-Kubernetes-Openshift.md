@@ -23,11 +23,13 @@ Configure the options as required for your project.
 
 **For versions 1.x.x of BW6 maven plugin**
 
-* clean package initialize docker:build
+* clean package initialize docker:build (During docker build, tag the images in the form gcr.io/<project-name>/<image-name> for Kubernetes).
 
 * initialize docker:start
 
-* initialize docker:push (before push make sure you generate token and authorize your docker host for GCP repo, follow the steps described below for docker login)
+* initialize docker:push 
+
+Before push make sure you generate token and authorize your docker host for GCP repo. Follow the steps described below for authorization and docker login.
 
 * initialize fabric8:json
 
@@ -38,11 +40,14 @@ Configure the options as required for your project.
 
 During the POM Generation phase:  Provide the deployment/service/HPA YAML files, select checkbox 'Provide the YML Resources', and provide the location in your machine where the files are stored.
 
-* clean package initialize docker:build
+* clean package initialize docker:build (During docker build, tag the images in the form gcr.io/<project-name>/<image-name> for Kubernetes and <REGISTRY-SERVICE-IP>:5000/<project-name>/<image-name> for Openshift).
 
 * initialize docker:start
 
-* initialize docker:push (before push make sure you generate token and authorize your docker host for GCP repo, follow the steps described below for docker login)
+* initialize docker:push 
+For Openshift, executing the command 'docker push <REGISTRY-SERVICE-IP>:5000/<project-name>/<image-name>' from the CLI is suggested.
+
+Before push make sure you generate token and authorize your docker host for GCP repo for Kubernetes , or a corresponding repository for your Openshift environment. Follow the steps described below for authorization and docker login.
 
 * com.tibco.plugins:bw6-maven-plugin:bwfabric8json    
 
@@ -51,8 +56,23 @@ During the POM Generation phase:  Provide the deployment/service/HPA YAML files,
 * initialize fabric8:apply
 
 
-**DOCKER AUTHORIZATION FOR GCP DOCKER REPO BEFORE TRYING DOCKER:PUSH**
+**DOCKER AUTHORIZATION BEFORE TRYING DOCKER:PUSH**
 
---- Windows --- gcloud auth print-access-token docker login -u _token -p "your token" https://gcr.io
+**FOR KUBERNETES**
 
---- Linux/OSX ---- docker login -u _token -p "$(gcloud auth print-access-token)" https://gcr.io
+--- Windows --- 
+gcloud auth print-access-token 
+docker login -u _token -p "your token" https://gcr.io
+
+--- Linux/OSX ---- 
+docker login -u _token -p "$(gcloud auth print-access-token)" https://gcr.io
+
+**FOR OPENSHIFT**
+
+--- Windows ---
+docker login -u $(oc whoami) -p $(oc whoami -t) <REGISTRY-SERVICE-IP>:5000
+
+--- Linux/OSX ----
+docker login -u `oc whoami` -p `oc whoami -t` <REGISTRY-SERVICE-IP>:5000
+
+
