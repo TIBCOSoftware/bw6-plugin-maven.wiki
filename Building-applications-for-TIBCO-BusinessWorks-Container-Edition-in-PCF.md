@@ -29,6 +29,7 @@ When the PCF platform is selected in the POM Generation UI, for deploying the ap
 **GOALS FOR CLOUD FOUNDRY**
 
 * Execute Maven Build goals such as cf:push , cf:scale etc.
+* While executing the goals, provide your credentials using system arguments: -Dcf.username and -Dcf.password . 
 
 * You can try other goals from studio, by creating new Maven Run Configurations for different goals , or from terminal pointing to your workspace using 'mvn initialize cf:command -Dpcf.property.file=pcfdev.properties'
 
