@@ -4,8 +4,7 @@ Welcome to the bw6-plugin-maven wiki!
 
 [Build the Maven Plugin](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Build)
 
-[Steps for TIBCO ActiveMatrix BusinessWorks™] (https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Steps-For-TIBCO-ActiveMatrix-BusinessWorks)
-
+[Steps for TIBCO ActiveMatrix BusinessWorks™](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Steps-For-TIBCO-ActiveMatrix-BusinessWorks)
 [Building-applications-for-TIBCO-BusinessWorks-Container-Edition](
 https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Building-applications-for-TIBCO-BusinessWorks-Container-Edition)
 

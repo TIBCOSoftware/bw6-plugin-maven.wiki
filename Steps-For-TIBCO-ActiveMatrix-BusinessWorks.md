@@ -1,5 +1,3 @@
-# Steps for TIBCO ActiveMatrix BusinessWorks™
-
 Running the Maven Build from Studio.
 
 a. Open the Studio.
