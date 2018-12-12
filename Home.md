@@ -11,6 +11,8 @@ https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Building-applications-for
 
 
 
+[Steps for EAR deployment with the config file](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/EAR-Deployment)
+
 [Accessing Shared Modules using Maven](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/SharedModule)
 
 
