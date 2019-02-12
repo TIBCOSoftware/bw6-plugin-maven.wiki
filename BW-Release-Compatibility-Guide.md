@@ -1,5 +1,6 @@
 | Maven Plugin Version|BusinessWorks Version |
 | ------------- | ------------- |
+| v 2.1.1   |BW 6.5.0 , BWCE 2.4.0 |
 | v 2.1.0   |BW 6.5.0 , BWCE 2.4.0 |
 | v 2.0.1, v 2.0.2   |BW 6.5.0 , BWCE 2.4.0 |
 | v 2.0.0   |BW 6.5.0 , BWCE 2.4.0 |
