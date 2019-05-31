@@ -15,10 +15,10 @@ Currently, Mocking Feature doesn't support the main process – they only mock t
 •	Apche Maven:
 https://maven.apache.org/download.cgi
 
-•	BusinessWorks Maven Plugin – follow instructions here:
-https://github.com/TIBCOSoftware/bw6-plugin-maven
+•	BusinessWorks Maven Plugin with version 2.2.0 should be installed. Please download the BW6-Maven-Plugin 2.2.0 from here:
+        https://github.com/TIBCOSoftware/bw6-plugin-maven/releases
 
-•   Activities to be mocked are in sub-process where sub-process is under Unit testing.
+•   Activities to be mocked should be present in sub-process where sub-process should be under Unit testing.
 
 •   Generate valid Mock Output XML file. Please refer to the Output File Generation section to generate the Mock Output file. 
 
