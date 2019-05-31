@@ -1,11 +1,13 @@
+
+***
 # **Mocking Support to BW Activities in BusinessWorks**
 
 ##  **Introduction**
 
 This document provides steps for adding mocking support for BW activities in BusinessWorks 2.4.4 with the Maven Plugin.
-User can skip execution of activity(usually activities that are based on external service) whose process is under Unit Testing.  
+User can skip execution of activity(usually activities that are based on external service) whose process is under Unit Testing. Mocking support functionality is required mainly for the BW activities that are based or dependent on some external Cloud Service or Database systems which are eventually under Unit Testing. To execute Unit Testing successfully on processes that contain these BW activities, we need to mock these BW activities. Now a dummy output can be added to mock activities that can be used in Unit testing for successful execution. 
 
-By design, BusinessWorks Mocking Feature doesn't support the main process – they only mock the activities from sub-processes.
+Currently, Mocking Feature doesn't support the main process – they only mock the activities from sub-processes.
 
 
 ## **Pre-requisites**
@@ -16,33 +18,37 @@ https://maven.apache.org/download.cgi
 •	BusinessWorks Maven Plugin – follow instructions here:
 https://github.com/TIBCOSoftware/bw6-plugin-maven
 
-•	Activity which we are mocking is in a sub-process which is under Unit testing.
+•   Activities to be mocked are in sub-process where sub-process is under Unit testing.
 
-•   Activities to be mocked are in sub-process
-
-•   Generate the Valid Mock Output XML file. Please refer the Output File Generation section to generate the Mock Output file. 
+•   Generate valid Mock Output XML file. Please refer to the Output File Generation section to generate the Mock Output file. 
 
  
 
 
 
-## Adding Mocking to an Activity
+## Adding Mock Output to an Activity
 
-This section assumes you have already created the demo project with subprocess which has the activities to be mock.
+This section assumes that you have already created the demo project with subprocess which has the activities to be mocked.
 
 1. Right-click on module project and select New->Tests Folder. This will add the "Tests" folder in the module project.
+
 [[images/image1.png]]
+
 
 2. Right-click on the Tests folder in Project Explorer and choose New -> Add Test File. Change the Test File name if needed and hit Next:
 
 [[images/image2.jpg]]
 
-3. Right-click on the activity to mock and select the option "Add Mock To Activity". 
+
+3. Right-click on the activity to mock and select an option "Add Mock To Activity". 
 
 [[images/image6.jpg]]
 
-4. New "Tests" tab will get added after selecting the option "Add Mock To Activity". "Tests" tab has "File Selector" to select the Output File. Select the output file using File Selector.
+
+4. New "Tests" tab will get added after selecting above option. This tab has "File Selector" to select the Output File. Select the output file using File Selector.
+
 [[images/image7.jpg]]
+
 
 
 ## Running the Unit Tests in Business Studio
@@ -51,46 +57,40 @@ This section assumes you have already created the demo project with subprocess w
 
 [[images/image8.jpg]]
 
-2. This will now have converted the existing projects to Maven nature, added a new project called *.application.parent and created pom.xml files in all projects:
+
+2. This will, now, convert the existing projects to Maven type and add a new project called *.application.parent and create pom.xml files in all projects:
 
 [[images/image10.jpg]]
 
-3. Right click on the parent project and run the "test" goal.
+
+3. Right click on the parent project and run "test" goal
+
 [[images/image9.jpg]]
+
 
 ##  **Steps to Generate the Mock Output File**
 1. Run the application in debug mode from the Business studio.
-2. Select the "Output" tab from the Job Data for an activity we need to generate the mock output file 
+2. Select "Output" tab from the Job Data for an activity which we need to generate the mock output file for
 3. Right click on the activity Name in Output tab and copy the data by selecting the option "Copy Variables" as shown in below image:
+
 [[images/image11.jpg]]
 
-3. Paste the copied data into the XML file and add opening and closing tag for variables
+
+4. Paste the copied data into the XML file and add opening and closing tag for variables
+
 [[images/image12.jpg]]
 
-4. Multiple variables can have for services like Rest. So in Job Data, the output will be shown for multiple variables. In this case append the file for each variable data.
+4. Services like REST and SOAP can have multiple variables. So in Job Data, the output will be shown for multiple variables. In this case, append the file for each variable data.
+
 [[images/image13.jpg]]
+
 
 ## Limitations
 
 * Only sub-processes can be used for unit testing – top-level processes aren’t supported
 * Process Starter and SignIn activities don't provide the Mocking Support.
 * BusinessWorks needs to be installed on the same server where the tests are to be run
+* Unit Tests can currently only be invoked via Maven
 
 
-* The following goals can be used with the BW Maven plug-in:
-1. clean – remove files generated by the previous build 
-2. initialize – initialize build state.  Always include
-3. site – generate the project’s site documentation, including unit test reports and test coverage reports
-4. test – run unit tests
-5. package – Build the BW ear file. Note that this also runs test, so don’t specify test if you’re including package
-6. deploy – deploy to the target environment
-
-These goals are all part of the standard Maven Lifecycle.  More information on the Maven lifecycle is available here:
-https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html
-•	Maven can be called from CI tools such as Jenkins
-
-
-
-
-
-
+***
