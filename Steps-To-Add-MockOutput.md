@@ -35,9 +35,13 @@ This section assumes that you have already created the demo project with subproc
 [[images/image1.png]]
 
 
-2. Right-click on the Tests folder in Project Explorer and choose New -> Add Test File. Change the Test File name if needed and hit Next:
+2. Right-click on the Tests folder in Project Explorer and choose New -> Add Test File. Change the Test File name if needed and hit Next which will show the wizard with a list of Sub-Processes. Select the subprocess having the activities to be mocked.
 
 [[images/image2.jpg]]
+
+[[images/image4.jpg]]
+
+
 
 
 3. Right-click on the activity to mock and select an option "Add Mock To Activity". 
@@ -45,7 +49,7 @@ This section assumes that you have already created the demo project with subproc
 [[images/image6.jpg]]
 
 
-4. New "Tests" tab will get added after selecting above option. This tab has "File Selector" to select the Output File. Select the output file using File Selector.
+4. New "Tests" tab will get added in the property section of activity after selecting the above option. This tab has "File Selector" to select the Output File. Select the output file using File Selector.
 
 [[images/image7.jpg]]
 
@@ -68,9 +72,13 @@ This section assumes that you have already created the demo project with subproc
 [[images/image9.jpg]]
 
 
+
+
+
+
 ##  **Steps to Generate the Mock Output File**
 1. Run the application in debug mode from the Business studio.
-2. Select "Output" tab from the Job Data for an activity which we need to generate the mock output file for
+2. Select the "Output" tab from the Job Data for an activity which we need to generate the mock output file for
 3. Right click on the activity Name in Output tab and copy the data by selecting the option "Copy Variables" as shown in below image:
 
 [[images/image11.jpg]]
