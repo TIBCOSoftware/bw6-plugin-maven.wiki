@@ -57,7 +57,7 @@ During the POM Generation phase:  Provide the deployment/service/HPA YAML files,
 
 For Openshift, execute the command 'docker push REGISTRY-SERVICE-IP:5000/project-name/image-name' from the CLI at the location of the maven application project.
 
-Before push make sure you generate token and authorize your docker host for GCP repo for Kubernetes , or a corresponding repository for your Openshift environment. Follow the steps described below for authorization and docker login.
+Before push make sure you generate token and authorize your docker host for GCP repo for Kubernetes , or a corresponding repository for your Openshift environment. Follow the steps described below in the section **DOCKER AUTHORIZATION BEFORE TRYING DOCKER:PUSH** for authorization and docker login.
 
 * com.tibco.plugins:bw6-maven-plugin:bwfabric8json    
 
@@ -65,6 +65,8 @@ Before push make sure you generate token and authorize your docker host for GCP 
 
 * initialize fabric8:apply
 
+The above commands can be chained together to execute all the goals in a single step, in the following manner : 
+clean package initialize docker:build docker:push com.tibco.plugins:bw6-maven-plugin:bwfabric8json fabric8:resource fabric8:apply
 
 **DOCKER AUTHORIZATION BEFORE TRYING DOCKER:PUSH**
 
