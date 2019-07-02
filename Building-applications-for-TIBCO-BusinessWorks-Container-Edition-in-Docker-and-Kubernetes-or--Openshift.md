@@ -65,7 +65,7 @@ Before push make sure you generate token and authorize your docker host for GCP 
 
 * initialize fabric8:apply
 
-The above commands can be chained together to execute all the goals in a single step, in the following manner : 
+**The above commands can be chained together to execute all the goals in a single step**, in the following manner : 
 clean package initialize docker:build docker:push com.tibco.plugins:bw6-maven-plugin:bwfabric8json fabric8:resource fabric8:apply
 
 **DOCKER AUTHORIZATION BEFORE TRYING DOCKER:PUSH**
