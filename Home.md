@@ -17,7 +17,9 @@ https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Building-applications-for
 
 ## Unit Testing
 
-[Unit Testing - Running Assertions](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/UnitTesting)
+[Unit Testing - Running Primitive Assertions](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/UnitTesting)
+
+[Unit Testing - Running Activity Assertions](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Running-Asssertions-Using-Activity-Mode)
 
 [Unit Testing - Steps To Add MockOutput](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Steps-To-Add-MockOutput)
 
