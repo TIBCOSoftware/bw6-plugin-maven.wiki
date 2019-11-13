@@ -15,6 +15,10 @@ https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Building-applications-for
 
 [Accessing Shared Modules using Maven](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/SharedModule)
 
+[Steps to add Process Diagram(.bwd files) in EAR](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Steps-to-add-Process-Diagram-in-EAR)
+
+
+
 ## Unit Testing
 
 [Unit Testing - Running Primitive Assertions](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/UnitTesting)
