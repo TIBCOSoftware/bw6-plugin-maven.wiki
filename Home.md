@@ -25,6 +25,8 @@ https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Building-applications-for
 
 [Unit Testing - Running Activity Assertions](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Running-Asssertions-Using-Activity-Mode)
 
+[Unit Testing - Running Activity Assertions using "Gold Input From File"](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Running-Asssertions-Using-Activity-Mode-with-GoldInputFile.md)
+
 [Unit Testing - Steps To Add MockOutput](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Steps-To-Add-MockOutput)
 
 
