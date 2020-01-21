@@ -53,7 +53,7 @@ This section assumes that you have already created the demo project with subproc
 
 [[images/image7.jpg]]
 
-5. Now the user can provide the relative mock output file in "Mock Output File" field. User need to keep mock output file in "Tests" folder of the BW project.
+5. Now the user can provide the relative mock output file in "Mock Output File" field. User need to keep mock output file in "Tests" folder of the BW project. User can create separate folder for mock files under "Tests" folder
 The relative path will have the value like "Tests/fileName.xml". It's mandatory to provide the "Tests" folder name also in relative path.
 Note: This feature will be available with BW Maven Plugin 2.5.0
 
