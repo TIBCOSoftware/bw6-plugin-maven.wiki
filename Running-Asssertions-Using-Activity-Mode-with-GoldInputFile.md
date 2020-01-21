@@ -43,10 +43,11 @@ of testFilePath is doc('file:///C:/Tests/UnitTestingsComplex.xml')).
 
 5. Now the user can provide the relative Gold Input file path in "Gold Input From File" field. User need to keep gold input file in "Tests" folder of the BW project. User can create separate folder for gold input files under "Tests" folder. 
 The relative path will have the value like "file:////Tests/UnitTestingsComplex.xml". It's mandatory to provide the "Tests" folder name also in relative path.
-Note: This feature will be available with BW Maven Plugin 2.5.0
 
-5. To create gold input file, Run the activity for which you need to add the assertions. Copy the input JOB data from debug console using the "copy values" option and paste in xml file. Change the input value with gold input values.
+   Note: This feature will be available with BW Maven Plugin 2.5.0
+
+6. To create gold input file, Run the activity for which you need to add the assertions. Copy the input JOB data from debug console using the "copy values" option and paste in xml file. Change the input value with gold input values.
 [[images/createInputFile.png]]
 
-6. To run the test case please refer "Running the Unit Tests in Business Studio" from https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/UnitTesting
+7. To run the test case please refer "Running the Unit Tests in Business Studio" from https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/UnitTesting
 
