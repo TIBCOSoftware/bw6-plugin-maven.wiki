@@ -44,9 +44,9 @@ Example: ('file:////home/Test/Mock_files/Activity_Assetion_IP_File.xml')
 [[images/testFilePath.png]]
 
 5. Now the user can provide the relative Gold Input file path in "Gold Input From File" field. User need to keep gold input file in "Tests" folder of the BW project. User can create separate folder for gold input files under "Tests" folder. 
-The relative path will have the value like doc('file:////Tests/UnitTestingsComplex.xml'). It's mandatory to provide the "Tests" folder name also in relative path.
+The relative path will have the value like doc('file:///Tests/UnitTestingsComplex.xml'). It's mandatory to provide the "Tests" folder name also in relative path.
 In case of Unix please provide the relative path like below:
-:- ('file:///home/Test/Mock_files/Activity_Assetion_IP_File.xml')
+:- ('file:////Tests/Mock_files/Activity_Assetion_IP_File.xml')
 
 
    Note: This feature will be available with BW Maven Plugin 2.5.0
