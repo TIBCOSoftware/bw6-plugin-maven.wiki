@@ -39,7 +39,7 @@ fileds. Map Activity variable from "datasource" section (In Image you can see it
 In "testFilePath" field, use the doc function from the URI function and provide the input file path in the format 'file:///inputFilepath'(In image the value
 of testFilePath is doc('file:///C:/Tests/UnitTestingsComplex.xml')).
 In the case of Unix systems, please provide the absolute path preceding the extra forward slash.
-Example: ('file:////home/Test/Mock_files/Activity_Assetion_IP_File.xml')
+Example: doc('file:////home/Test/Mock_files/Activity_Assetion_IP_File.xml')
 
 [[images/testFilePath.png]]
 
