@@ -1,0 +1,7 @@
+<FileNotFoundException>
+	<ns0:FileNotFoundException xmlns:ns0="http://schemas.tibco.com/bw/plugins/file/5.0/fileExceptions">
+		<msg>File [C:\TIBCO_INSTALLER\BWCE\BWCE2.5.2V59\studio\4.0\eclipse\""] was not found due to fault [C:\TIBCO_INSTALLER\BWCE\BWCE2.5.2V59\studio\4.0\eclipse\"" (The filename, directory name, or volume label syntax is incorrect)].-{ActivityName=WriteFile, ProcessName=faultproject.SubProcessWriteFilecatchAll, ModuleName=FaultProject}</msg>
+		<msgCode>TIBCO-BW-PALETTE-FILE-500020</msgCode>
+		<fileName>C:\TIBCO_INSTALLER\BWCE\BWCE2.5.2V59\studio\4.0\eclipse\""</fileName>
+	</ns0:FileNotFoundException>
+</FileNotFoundException>

@@ -29,6 +29,9 @@ https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Building-applications-for
 
 [Unit Testing - Steps To Add MockOutput](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Steps-To-Add-MockOutput)
 
+[Unit Testing - Steps To Add MockFault](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Steps-To-Add-MockFault)
+
+
 
 
 [Help](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Help)
