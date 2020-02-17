@@ -57,20 +57,8 @@ This section assumes that you have already created the demo project with subproc
 
 ## Running the Unit Tests in Business Studio
 
-1. In Business Studio, right-click on .application and choose "Generate POM for Application".  Set Tibco Home as the TIBCO Home for your BW installation with no trailing slash, e.g. C:\tibco\bw651 for Windows.  Set BW Home as the relative path to the version-specific BW folder under TIBCO Home (with a leading slash and no trailing slash), e.g. \bw\6.5 for Windows.  Hit Finish:
-
-[[images/image8.jpg]]
-
-
-2. This will, now, convert the existing projects to Maven type and add a new project called *.application.parent and create pom.xml files in all projects:
-
-[[images/image10.jpg]]
-
-
-3. Right click on the parent project and run "test" goal
-
-[[images/image9.jpg]]
-
+Please refer below link :
+https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Steps-To-Add-MockOutput#running-the-unit-tests-in-business-studio
 
 
 
