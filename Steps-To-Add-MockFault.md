@@ -34,7 +34,7 @@ This section assumes that you have already created the demo project with subproc
 [[images/image1.png]]
 
 
-2. Right-click on the Tests folder in Project Explorer and choose New -> Add Test File. Change the Test File name if needed and hit Next which will show the wizard with a list of Sub-Processes. Select the subprocess having the activities to be mocked.
+2. Right-click on the Tests folder in Project Explorer and choose New -> Add Test File. Change the Test File name if needed and hit Next which will show the wizard with a list of Sub-Processes. Select the subprocess having the activities whose faults to be mocked.
 
 [[images/image2.jpg]]
 
@@ -48,7 +48,7 @@ This section assumes that you have already created the demo project with subproc
 [[images/ActivityFault1.png]]
 
 
-4. New "Tests" tab will get added in the property section of activity after selecting the above option. This tab has "File Selector" to select the mock fault File. Select the output file using File Selector. user can provide the relative mock fault file in "Mock Fault File" field
+4. New "Tests" tab will get added in the property section of activity after selecting the above option. This tab has "File Selector" to select the mock fault File. Select the mock fault data file using File Selector. user can provide the relative mock fault file in "Mock Fault File" field
 
 [[images/ActivityFault2.png]]
 
