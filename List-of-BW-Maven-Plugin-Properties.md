@@ -20,3 +20,15 @@ _**Following properties are available from BW Maven Plugin 2.3.0**_
 
 
 <br>This property can be used along with "**test**" and "**site**" goal <br>
+
+ # 3. showFailureDetails
+"showFailureDetails" is used to show provided Input and Gold Input in case of Test Failure.
+### Values:
+     true:  It will show the failure details in the console logs and BW execution report for the activities which are under unit testing from BW application.
+     false: It will not show the failure details in the console logs and BW execution report for the activities which are under unit testing from BW application.
+### Example:
+ >mvn test -DshowFailureDetails=true
+ >mvn site -DshowFailureDetails=true
+
+
+<br>This property can be used along with "**test**" and "**site**" goal <br>
