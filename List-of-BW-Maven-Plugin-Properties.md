@@ -28,7 +28,7 @@ _**Following properties are available from BW Maven Plugin 2.3.0**_
      false: It will not show the failure details in the console logs and BW execution report for the activities which are under unit testing from BW application.
 ### Example:
  >mvn test -DshowFailureDetails=true
- >mvn site -DshowFailureDetails=true
+<br>mvn site -DshowFailureDetails=true
 
 
 <br>This property can be used along with "**test**" and "**site**" goal <br>
