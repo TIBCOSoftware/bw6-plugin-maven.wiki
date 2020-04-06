@@ -31,6 +31,10 @@ https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Building-applications-for
 
 [Unit Testing - Steps To Add MockFault](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Steps-To-Add-MockFault)
 
+[Unit Testing - Steps To Add Test Suite](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Steps-To-Add-TestSuite)
+
+[Unit Testing - List of BW-Maven-Plugin Properties](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/List-of-BW-Maven-Plugin-Properties)
+
 
 
 
