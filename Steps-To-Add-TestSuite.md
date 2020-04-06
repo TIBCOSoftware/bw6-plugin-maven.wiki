@@ -3,7 +3,7 @@
 ##  **Introduction**
 
 This document provides steps to add and Run the Test Suite in BusinessWorks 6.6.1 with BW Maven Plugin 2.7.0.
-The Test Suite feature provides to run selected test cases while running the "test" goal.
+The Test Suite feature provides functionality to run set of test cases while running the "test" goal.
 
 
 ## **Pre-requisites**
