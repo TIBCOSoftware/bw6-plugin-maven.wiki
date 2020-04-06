@@ -38,11 +38,11 @@ _**Following properties are available from BW Maven Plugin 2.3.0**_
 
 ### Example:
  >mvn test -DtestSuiteName=%Test Suite Name%
- <br>test -DtestSuiteName=ActivityAssertionTestSuite.bwts       
+ <br>mvn test -DtestSuiteName=ActivityAssertionTestSuite.bwts       
 		
 User can Run mutiple test suite in sequence by proving the Test Suite names seperate by "/".
 
- >test -DtestSuiteName=%TestSuiteName1%/%TestSuiteName2%
- <br>test -DtestSuiteName=ActivityAssertionTestSuite.bwts/FaultTestSuite.bwts
+ >mvn test -DtestSuiteName=%TestSuiteName1%/%TestSuiteName2%
+ <br>mvn test -DtestSuiteName=ActivityAssertionTestSuite.bwts/FaultTestSuite.bwts
 
 <br>This property can be used along with "**test**" and "**site**" goal <br>
