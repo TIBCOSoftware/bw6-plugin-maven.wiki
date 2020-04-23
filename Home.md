@@ -17,6 +17,8 @@ https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Building-applications-for
 
 [Steps to add Process Diagram(.bwd files) in EAR](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Steps-to-add-Process-Diagram-in-EAR)
 
+[Validate BW Project and Generate Process Diagram using BW Maven Goal] (https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Running-BW-Design-Utility-Goal)
+
 
 
 ## Unit Testing
