@@ -4,7 +4,7 @@
 
 ## **Prerequisites**
 •        Apche Maven: https://maven.apache.org/download.cgi>
-<br>•        BusinessWorks Installer 6.6.1 
+<br>•        BusinessWorks Installer BW 6.6.1 /BWCE 2.5.3
 <br>•        BusinessWorks Maven Plugin 2.7.0 – https://github.com/TIBCOSoftware/bw6-plugin-maven/releases 
 
 All Prerequisites should be installed on the same machine.
