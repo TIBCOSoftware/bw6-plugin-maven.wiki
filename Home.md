@@ -19,6 +19,8 @@ https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Building-applications-for
 
 [Validate BW Project and Generate Process Diagram using BW Maven Goal](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Running-BW-Design-Utility-Goal)
 
+[Basic Steps for CI/CD using Jenkins](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Basic-Steps-for-CI-CD-using-Jenkins)
+
 
 
 ## Unit Testing
@@ -36,6 +38,7 @@ https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Building-applications-for
 [Unit Testing - Steps To Add Test Suite](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Steps-To-Add-TestSuite)
 
 [Unit Testing - List of BW-Maven-Plugin Properties](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/List-of-BW-Maven-Plugin-Properties)
+
 
 
 
