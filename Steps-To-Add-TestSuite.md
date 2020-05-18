@@ -7,13 +7,9 @@ The Test Suite feature provides functionality to run set of test cases while run
 
 
 ## **Pre-requisites**
-•	BW 6.6.1 / BWCE 2.5.3
-
-•	Maven:
-https://maven.apache.org/download.cgi
-
-•	BusinessWorks Maven Plugin 2.7.0 – https://github.com/TIBCOSoftware/bw6-plugin-maven/releases
-
+• Apche Maven: https://maven.apache.org/download.cgi
+<br>• BusinessWorks Installer BW 6.6.1 /BWCE 2.5.3
+<br>• BusinessWorks Maven Plugin 2.7.0 – https://github.com/TIBCOSoftware/bw6-plugin-maven/releases
 
 ## Adding Test Suite
 
