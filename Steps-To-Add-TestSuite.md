@@ -7,7 +7,7 @@ The Test Suite feature provides functionality to run set of test cases while run
 
 
 ## **Pre-requisites**
-•	BW 6.6.1
+•	BW 6.6.1 / BWCE 2.5.3
 
 •	Maven:
 https://maven.apache.org/download.cgi
