@@ -51,8 +51,11 @@ In case of Unix please provide the relative path like below:
 
    Note: This feature will be available with BW Maven Plugin 2.5.0
 
-6. To create gold input file, Run the activity for which you need to add the assertions. Copy the input JOB data from debug console using the "copy values" option and paste in xml file. Change the input value with gold input values.
+6. To create gold input file, Run the activity for which you need to add the assertions. Copy the input JOB data from debug console using the "copy values" option and paste in xml file. Linearize the copied xml data.Change the input value with gold input values.
+
 [[images/createInputFile.png]]
+
+Note: It's mandatory to linearize the copied xml data.
 
 7. To run the test case please refer "Running the Unit Tests in Business Studio" from https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/UnitTesting
 
