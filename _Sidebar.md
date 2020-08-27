@@ -1,4 +1,4 @@
-* [Home](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki)
+[TIBCO BW6 Maven Plugin Home](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki)
 
 **Getting started**
  * [Steps to Mavenize BW Application](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Steps-For-TIBCO-ActiveMatrix-BusinessWorks)
