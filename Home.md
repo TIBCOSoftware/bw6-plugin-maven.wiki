@@ -1,15 +1,15 @@
-Welcome to the bw6-plugin-maven wiki!
+Welcome to the TIBCO BusinessWorks 6.x Maven Plugin wiki!
 
-[Release Notes](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Release-Notes)
-
-[Build the Maven Plugin](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Build)
+## Getting Started
 
 [Steps for TIBCO ActiveMatrix BusinessWorks™](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Steps-For-TIBCO-ActiveMatrix-BusinessWorks)
 
 [Building-applications-for-TIBCO-BusinessWorks-Container-Edition](
 https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Building-applications-for-TIBCO-BusinessWorks-Container-Edition)
 
+ * [Docker + Kubernetes/Openshift](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Building-applications-for-TIBCO-BusinessWorks-Container-Edition-in-Docker-and-Kubernetes-or--Openshift)
 
+ * [CloudFoundry](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Building-applications-for-TIBCO-BusinessWorks-Container-Edition-in-PCF)
 
 [Steps for EAR deployment with the config file](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/EAR-Deployment)
 
@@ -40,7 +40,10 @@ https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Building-applications-for
 [Unit Testing - List of BW-Maven-Plugin Properties](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/List-of-BW-Maven-Plugin-Properties)
 
 
-
-
+## Help & Contribute
 
 [Help](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Help)
+
+[Release Notes](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Release-Notes)
+
+[Step to Build the Maven Plugin](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Build)
