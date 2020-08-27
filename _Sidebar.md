@@ -1,5 +1,4 @@
 * [Home](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki)
-***
 **Getting started**
  * [Steps to Mavenize BW Application](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Steps-For-TIBCO-ActiveMatrix-BusinessWorks)
  * [Building applications for BWCE](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Building-applications-for-TIBCO-BusinessWorks-Container-Edition)
@@ -8,7 +7,6 @@
  * [Add Process Diagram in EAR](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Steps-to-add-Process-Diagram-in-EAR)
  * [BW Design Utility Goals](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Running-BW-Design-Utility-Goal)
  * [CI/CD using Jenkins](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Basic-Steps-for-CI-CD-using-Jenkins)
-***
 **Unit Testing**
  * [Primitive Assertion](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/UnitTesting)
  * [Activity Assertion](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Running-Asssertions-Using-Activity-Mode)
@@ -17,7 +15,6 @@
  * [Mock Fault](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Steps-To-Add-MockFault)
  * [Test Suite](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Steps-To-Add-TestSuite)
  * [Plugin Properties](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/List-of-BW-Maven-Plugin-Properties)
-***
 **Help & Contribute**
  * [Help](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Help)
  * [Plugin Build steps](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Build)
