@@ -17,12 +17,12 @@ Add below loggers in `<TIBCO-HOME>\bw\6.x\config\design\logback\logback.xml`
 
 * **Execute OSGI commands during Unit Tests** _(Available from 2.7.1 onwards)_
 <br>Execute OSGi commands while executing Unit tests by providing commands as below -
-<br>`mvn test -osgiCommands=la,lp,bundles`
+<br>`mvn test -DosgiCommands=la,lp,bundles`
 <br> [List of OSGi Commands](https://docs.tibco.com/pub/activematrix_businessworks/6.6.1/doc/html/GUID-4AC8019F-701F-48BD-BC44-2A293E4C3796.html)
 
 * **BW Engine Startup Wait Time during Unit Test** _(Available from 2.7.1 onwards)_
 <br> While running the Unit tests, If the application is impaired or stuck, the maven plugin will wait for 2 mins before exiting the process. The default time can be overriden by providing argument as below -
-<br> `mvn test -engineStartupWaitTime=5`
+<br> `mvn test -DengineStartupWaitTime=5`
 
 * **Connection and read Timeout** _(Available from 2.7.1 onwards)_
 <br> If you are facing connection or read timeout error while depoying application on Admin. You can override the default timeout value(120000 ms) by providing plugin configuration in pom.xml as below -
