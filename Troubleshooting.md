@@ -1,9 +1,10 @@
 * **Enable debug logs while running maven command**
-<br> Use -X flag `mvn -X`
+<br> Use -X flag 
+<br>`mvn -X <commands>`
 <br> Select "Debug output" option in Maven Run\Debug Configuration
 
 * **BW Unit test debug logging**
-Add below loggers in <TIBCO-HOME>\bw\6.x\config\design\logback\logback.xml
+Add below loggers in `<TIBCO-HOME>\bw\6.x\config\design\logback\logback.xml`
 ```xml
 <logger name="com.tibco.bw.core.runtime.bw.tests">
     <level value="DEBUG"/>
