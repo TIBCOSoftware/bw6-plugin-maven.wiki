@@ -9,7 +9,7 @@
 
 All Prerequisites should be installed on the same machine.
 
-
+> **Note** : From 2.7.1 onwards, the plugin also imports the projects into the workspace.
 
 ## Running "bwdesignUtility" goal
 This section assumes that the user already has BW Unit Test Project with POM generated includes valid Tibco Home and BW Home
@@ -19,139 +19,143 @@ This section assumes that the user already has BW Unit Test Project with POM gen
   <br> **_mvn com.tibco.plugins:bw6-maven-plugin:bwdesignUtility -DcommandName=validate_**. 
 <br>This will validate the BW project
 
-`Microsoft Windows [Version 10.0.18362.657]`
-`(c) 2019 Microsoft Corporation. All rights reserved.`
+```
+Microsoft Windows [Version 10.0.18362.657]
+(c) 2019 Microsoft Corporation. All rights reserved.
 
-`C:\Users\sdarekar\workspace\BW6.6.1V15\UnitTestDemoProject.application.parent>mvn com.tibco.plugins:bw6-maven-plugin:bwdesignUtility -DcommandName=validate`
-<br>`[INFO] Scanning for projects...`
-<br>`[INFO] Starting Maven Build for BW6 Project.................................`
-<br>`[INFO] Checking for In-Project JAR dependencies if any and Pushing them to Local Maven Repository`
-<br>`[INFO] ------------------------------------------------------------------------`
-<br>`[INFO] Reactor Build Order:`
-<br>`[INFO]`
-<br>`[INFO] UnitTestDemoProject.application.parent                             [pom]`
-<br>`[INFO] UnitTestDemoProject                                           [bwmodule]`
-<br>`[INFO] UnitTestDemoProject.application                                  [bwear]`
-<br>`[INFO]`
-<br>`[INFO] --------< com.tibco.bw:UnitTestDemoProject.application.parent >---------`
-<br>`[INFO] Building UnitTestDemoProject.application.parent 1.0.0-SNAPSHOT     [1/3]`
-<br>`[INFO] --------------------------------[ pom ]---------------------------------`
-<br>`[INFO]`
-<br>`[INFO] --- bw6-maven-plugin:2.6.0:bwdesignUtility (default-cli) @ UnitTestDemoProject.application.parent ---`
-<br>`[INFO]`
-<br>`[INFO] ------------------< com.tibco.bw:UnitTestDemoProject >------------------`
-<br>`[INFO] Building UnitTestDemoProject 1.0.0-SNAPSHOT                        [2/3]`
-<br>`[INFO] ------------------------------[ bwmodule ]------------------------------`
-<br>`[INFO]`
-<br>`[INFO] --- bw6-maven-plugin:2.6.0:bwdesignUtility (default-cli) @ UnitTestDemoProject ---`
-<br>`[INFO]`
-<br>`[INFO] ------------< com.tibco.bw:UnitTestDemoProject.application >------------`
-<br>`[INFO] Building UnitTestDemoProject.application 1.0.0-SNAPSHOT            [3/3]`
-<br>`[INFO] -------------------------------[ bwear ]--------------------------------`
-<br>`[INFO]`
-<br>`[INFO] --- bw6-maven-plugin:2.6.0:bwdesignUtility (default-cli) @ UnitTestDemoProject.application ---`
-<br>`[info] ---------------------Validating BW Project-----------------------`
-<br>`org.eclipse.m2e.logback.configuration: The org.eclipse.m2e.logback.configuration bundle was activated before the state location was initialized.  Will retry after the state location is initialized.`
-<br>`org.eclipse.m2e.logback.configuration: Logback config file: C:\Users\sdarekar\workspace\BW6.6.1V15\.metadata\.plugins\org.eclipse.m2e.logback.configuration\logback.1.6.2.20151013-0836.xml`
-<br>`TIBCO ActiveMatrix BusinessWorks version 6.6.1 V15 2020-04-07, build V15, 2020-04-07`
-<br>`Workspace [C:\Users\sdarekar\workspace\BW6.6.1V15]`
+C:\Users\sdarekar\workspace\BW6.6.1V15\UnitTestDemoProject.application.parent>mvn com.tibco.plugins:bw6-maven-plugin:bwdesignUtility -DcommandName=validate
+[INFO] Scanning for projects...
+[INFO] Starting Maven Build for BW6 Project.................................
+[INFO] Checking for In-Project JAR dependencies if any and Pushing them to Local Maven Repository
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO]
+[INFO] UnitTestDemoProject.application.parent                             [pom]
+[INFO] UnitTestDemoProject                                           [bwmodule]
+[INFO] UnitTestDemoProject.application                                  [bwear]
+[INFO]
+[INFO] --------< com.tibco.bw:UnitTestDemoProject.application.parent >---------
+[INFO] Building UnitTestDemoProject.application.parent 1.0.0-SNAPSHOT     [1/3]
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO]
+[INFO] --- bw6-maven-plugin:2.6.0:bwdesignUtility (default-cli) @ UnitTestDemoProject.application.parent ---
+[INFO]
+[INFO] ------------------< com.tibco.bw:UnitTestDemoProject >------------------
+[INFO] Building UnitTestDemoProject 1.0.0-SNAPSHOT                        [2/3]
+[INFO] ------------------------------[ bwmodule ]------------------------------
+[INFO]
+[INFO] --- bw6-maven-plugin:2.6.0:bwdesignUtility (default-cli) @ UnitTestDemoProject ---
+[INFO]
+[INFO] ------------< com.tibco.bw:UnitTestDemoProject.application >------------
+[INFO] Building UnitTestDemoProject.application 1.0.0-SNAPSHOT            [3/3]
+[INFO] -------------------------------[ bwear ]--------------------------------
+[INFO]
+[INFO] --- bw6-maven-plugin:2.6.0:bwdesignUtility (default-cli) @ UnitTestDemoProject.application ---
+[info] ---------------------Validating BW Project-----------------------
+org.eclipse.m2e.logback.configuration: The org.eclipse.m2e.logback.configuration bundle was activated before the state location was initialized.  Will retry after the state location is initialized.
+org.eclipse.m2e.logback.configuration: Logback config file: C:\Users\sdarekar\workspace\BW6.6.1V15\.metadata\.plugins\org.eclipse.m2e.logback.configuration\logback.1.6.2.20151013-0836.xml
+TIBCO ActiveMatrix BusinessWorks version 6.6.1 V15 2020-04-07, build V15, 2020-04-07
+Workspace [C:\Users\sdarekar\workspace\BW6.6.1V15]
 
-<br>`BusinessWorks Design Time Console`
+BusinessWorks Design Time Console
 
-<br>`Type 'help' or 'help -a|-all' for the list of available commands`
-<br>`and 'help command' for help on any specific command.`
-<br>`Enter 'exit' to exit the shell.`
+Type 'help' or 'help -a|-all' for the list of available commands
+and 'help command' for help on any specific command.
+Enter 'exit' to exit the shell.
 
-<br>`bwdesign>`
+bwdesign>
 
 
-<br>`[INFO]Validation started for the module [UnitTestDemoProject]`
-<br>`[INFO]No validation errors found for the module [UnitTestDemoProject]`
-<br>`[INFO]Validation started for the module [UnitTestDemoProject.application]`
-<br>`[INFO]No validation errors found for the module [UnitTestDemoProject.application]`
-<br>`[INFO]Validation started for the module [UnitTestDemoProject.application.parent]`
-<br>`[ERROR]Unable to load bundle for the BW module [UnitTestDemoProject.application.parent]. Check if it exists.`
-<br>`[INFO]Found 0 errors and 0 warnings in module [UnitTestDemoProject.application.parent]`
-<br>`[INFO]Found 0 errors and 0 warnings in module [UnitTestDemoProject.application]`
-<br>`[INFO]Found 0 errors and 0 warnings in module [UnitTestDemoProject]`
+[INFO]Validation started for the module [UnitTestDemoProject]
+[INFO]No validation errors found for the module [UnitTestDemoProject]
+[INFO]Validation started for the module [UnitTestDemoProject.application]
+[INFO]No validation errors found for the module [UnitTestDemoProject.application]
+[INFO]Validation started for the module [UnitTestDemoProject.application.parent]
+[ERROR]Unable to load bundle for the BW module [UnitTestDemoProject.application.parent]. Check if it exists.
+[INFO]Found 0 errors and 0 warnings in module [UnitTestDemoProject.application.parent]
+[INFO]Found 0 errors and 0 warnings in module [UnitTestDemoProject.application]
+[INFO]Found 0 errors and 0 warnings in module [UnitTestDemoProject]
 
-<br>`bwdesign>`
-<br>`[INFO] ------------------------------------------------------------------------`
-<br>`[INFO] Reactor Summary for UnitTestDemoProject.application.parent 1.0.0-SNAPSHOT:`
-<br>`[INFO]`
-<br>`[INFO] UnitTestDemoProject.application.parent ............. SUCCESS [  0.332 s]`
-<br>`[INFO] UnitTestDemoProject ................................ SUCCESS [  0.572 s]`
-<br>`[INFO] UnitTestDemoProject.application .................... SUCCESS [ 27.366 s]`
-<br>`[INFO] ------------------------------------------------------------------------`
-<br>`[INFO] BUILD SUCCESS`
-<br>`[INFO] ------------------------------------------------------------------------`
-<br>`[INFO] Total time:  30.440 s`
-<br>`[INFO] Finished at: 2020-04-22T16:20:11+05:30`
-<br>`[INFO] ------------------------------------------------------------------------`
+bwdesign>
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for UnitTestDemoProject.application.parent 1.0.0-SNAPSHOT:
+[INFO]
+[INFO] UnitTestDemoProject.application.parent ............. SUCCESS [  0.332 s]
+[INFO] UnitTestDemoProject ................................ SUCCESS [  0.572 s]
+[INFO] UnitTestDemoProject.application .................... SUCCESS [ 27.366 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  30.440 s
+[INFO] Finished at: 2020-04-22T16:20:11+05:30
+[INFO] ------------------------------------------------------------------------
 
+```
 
 3. To generate the process diagram for the project enter "bwdesignUtility" goal by passing the commandName argument with value "gen_diagrams" in the following way:
 <br>   **_mvn com.tibco.plugins:bw6-maven-plugin:bwdesignUtility -DcommandName=gen_diagrams_** .
 <br> This will generate a process diagram in "resources" folder of BW application project.
 
+```
+C:\Users\sdarekar\workspace\BW6.6.1V15\UnitTestDemoProject.application.parent>mvn com.tibco.plugins:bw6-maven-plugin:bwdesignUtility -DcommandName=gen_diagrams
+[INFO] Scanning for projects...
+[INFO] Starting Maven Build for BW6 Project.................................
+[INFO] Checking for In-Project JAR dependencies if any and Pushing them to Local Maven Repository
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO]
+[INFO] UnitTestDemoProject.application.parent                             [pom]
+[INFO] UnitTestDemoProject                                           [bwmodule]
+[INFO] UnitTestDemoProject.application                                  [bwear]
+[INFO]
+[INFO] --------< com.tibco.bw:UnitTestDemoProject.application.parent >---------
+[INFO] Building UnitTestDemoProject.application.parent 1.0.0-SNAPSHOT     [1/3]
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO]
+[INFO] --- bw6-maven-plugin:2.6.0:bwdesignUtility (default-cli) @ UnitTestDemoProject.application.parent ---
+[INFO]
+[INFO] ------------------< com.tibco.bw:UnitTestDemoProject >------------------
+[INFO] Building UnitTestDemoProject 1.0.0-SNAPSHOT                        [2/3]
+[INFO] ------------------------------[ bwmodule ]------------------------------
+[INFO]
+[INFO] --- bw6-maven-plugin:2.6.0:bwdesignUtility (default-cli) @ UnitTestDemoProject ---
+[INFO]
+[INFO] ------------< com.tibco.bw:UnitTestDemoProject.application >------------
+[INFO] Building UnitTestDemoProject.application 1.0.0-SNAPSHOT            [3/3]
+[INFO] -------------------------------[ bwear ]--------------------------------
+[INFO]
+[INFO] --- bw6-maven-plugin:2.6.0:bwdesignUtility (default-cli) @ UnitTestDemoProject.application ---
+[info] ---------------------Generating Process diagram-----------------------
+org.eclipse.m2e.logback.configuration: The org.eclipse.m2e.logback.configuration bundle was activated before the state location was initialized.  Will retry after the state location is initialized.
+org.eclipse.m2e.logback.configuration: Logback config file: C:\Users\sdarekar\workspace\BW6.6.1V15\.metadata\.plugins\org.eclipse.m2e.logback.configuration\logback.1.6.2.20151013-0836.xml
+TIBCO ActiveMatrix BusinessWorks version 6.6.1 V15 2020-04-07, build V15, 2020-04-07
+Workspace [C:\Users\sdarekar\workspace\BW6.6.1V15]
 
-<br>`C:\Users\sdarekar\workspace\BW6.6.1V15\UnitTestDemoProject.application.parent>mvn com.tibco.plugins:bw6-maven-plugin:bwdesignUtility -DcommandName=gen_diagrams`
-<br>`[INFO] Scanning for projects...`
-<br>`[INFO] Starting Maven Build for BW6 Project.................................`
-<br>`[INFO] Checking for In-Project JAR dependencies if any and Pushing them to Local Maven Repository`
-<br>`[INFO] ------------------------------------------------------------------------`
-<br>`[INFO] Reactor Build Order:`
-<br>`[INFO]`
-<br>`[INFO] UnitTestDemoProject.application.parent                             [pom]`
-<br>`[INFO] UnitTestDemoProject                                           [bwmodule]`
-<br>`[INFO] UnitTestDemoProject.application                                  [bwear]`
-<br>`[INFO]`
-<br>`[INFO] --------< com.tibco.bw:UnitTestDemoProject.application.parent >---------`
-<br>`[INFO] Building UnitTestDemoProject.application.parent 1.0.0-SNAPSHOT     [1/3]`
-<br>`[INFO] --------------------------------[ pom ]---------------------------------`
-<br>`[INFO]`
-<br>`[INFO] --- bw6-maven-plugin:2.6.0:bwdesignUtility (default-cli) @ UnitTestDemoProject.application.parent ---`
-<br>`[INFO]`
-<br>`[INFO] ------------------< com.tibco.bw:UnitTestDemoProject >------------------`
-<br>`[INFO] Building UnitTestDemoProject 1.0.0-SNAPSHOT                        [2/3]`
-<br>`[INFO] ------------------------------[ bwmodule ]------------------------------`
-<br>`[INFO]`
-<br>`[INFO] --- bw6-maven-plugin:2.6.0:bwdesignUtility (default-cli) @ UnitTestDemoProject ---`
-<br>`[INFO]`
-<br>`[INFO] ------------< com.tibco.bw:UnitTestDemoProject.application >------------`
-<br>`[INFO] Building UnitTestDemoProject.application 1.0.0-SNAPSHOT            [3/3]`
-<br>`[INFO] -------------------------------[ bwear ]--------------------------------`
-<br>`[INFO]`
-<br>`[INFO] --- bw6-maven-plugin:2.6.0:bwdesignUtility (default-cli) @ UnitTestDemoProject.application ---`
-<br>`[info] ---------------------Generating Process diagram-----------------------`
-<br>`org.eclipse.m2e.logback.configuration: The org.eclipse.m2e.logback.configuration bundle was activated before the state location was initialized.  Will retry after the state location is initialized.`
-<br>`org.eclipse.m2e.logback.configuration: Logback config file: C:\Users\sdarekar\workspace\BW6.6.1V15\.metadata\.plugins\org.eclipse.m2e.logback.configuration\logback.1.6.2.20151013-0836.xml`
-<br>`TIBCO ActiveMatrix BusinessWorks version 6.6.1 V15 2020-04-07, build V15, 2020-04-07`
-<br>`Workspace [C:\Users\sdarekar\workspace\BW6.6.1V15]`
+BusinessWorks Design Time Console
 
-<br>`BusinessWorks Design Time Console`
+Type 'help' or 'help -a|-all' for the list of available commands
+and 'help command' for help on any specific command.
+Enter 'exit' to exit the shell.
 
-<br>`Type 'help' or 'help -a|-all' for the list of available commands`
-<br>`and 'help command' for help on any specific command.`
-<br>`Enter 'exit' to exit the shell.`
+bwdesign>
+bwdesign>
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for UnitTestDemoProject.application.parent 1.0.0-SNAPSHOT:
+[INFO]
+[INFO] UnitTestDemoProject.application.parent ............. SUCCESS [  0.380 s]
+[INFO] UnitTestDemoProject ................................ SUCCESS [  0.503 s]
+[INFO] UnitTestDemoProject.application .................... SUCCESS [ 27.972 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  30.861 s
+[INFO] Finished at: 2020-04-22T16:43:26+05:30
+[INFO] ------------------------------------------------------------------------
 
-<br>`bwdesign>`
-<br>`bwdesign>`
-<br>`[INFO] ------------------------------------------------------------------------`
-<br>`[INFO] Reactor Summary for UnitTestDemoProject.application.parent 1.0.0-SNAPSHOT:`
-<br>`[INFO]`
-<br>`[INFO] UnitTestDemoProject.application.parent ............. SUCCESS [  0.380 s]`
-<br>`[INFO] UnitTestDemoProject ................................ SUCCESS [  0.503 s]`
-<br>`[INFO] UnitTestDemoProject.application .................... SUCCESS [ 27.972 s]`
-<br>`[INFO] ------------------------------------------------------------------------`
-<br>`[INFO] BUILD SUCCESS`
-<br>`[INFO] ------------------------------------------------------------------------`
-<br>`[INFO] Total time:  30.861 s`
-<br>`[INFO] Finished at: 2020-04-22T16:43:26+05:30`
-<br>`[INFO] ------------------------------------------------------------------------`
-
-
+```
 
 4. To  validate BW project and generate process diagram for BW project sequentially, run the  "bwdesignUtility" command without passing an argument "commandName"
-   <br>**_mvn com.tibco.plugins:bw6-maven-plugin:bwdesignUtility_**
+>mvn com.tibco.plugins:bw6-maven-plugin:bwdesignUtility
+
+
    
