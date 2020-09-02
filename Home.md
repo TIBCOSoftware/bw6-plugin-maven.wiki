@@ -25,19 +25,19 @@ https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Building-applications-for
 
 ## Unit Testing
 
-[Unit Testing - Running Primitive Assertions](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/UnitTesting)
+[Running Primitive Assertions](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/UnitTesting)
 
-[Unit Testing - Running Activity Assertions](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Running-Asssertions-Using-Activity-Mode)
+[Running Activity Assertions](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Running-Asssertions-Using-Activity-Mode)
 
-[Unit Testing - Running Activity Assertions using "Gold Input From File"](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Running-Asssertions-Using-Activity-Mode-with-GoldInputFile)
+[Running Activity Assertions using "Gold Input From File"](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Running-Asssertions-Using-Activity-Mode-with-GoldInputFile)
 
-[Unit Testing - Steps To Add MockOutput](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Steps-To-Add-MockOutput)
+[Steps To Add MockOutput](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Steps-To-Add-MockOutput)
 
-[Unit Testing - Steps To Add MockFault](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Steps-To-Add-MockFault)
+[Steps To Add MockFault](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Steps-To-Add-MockFault)
 
-[Unit Testing - Steps To Add Test Suite](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Steps-To-Add-TestSuite)
+[Steps To Add Test Suite](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Steps-To-Add-TestSuite)
 
-[Unit Testing - List of BW-Maven-Plugin Properties](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/List-of-BW-Maven-Plugin-Properties)
+[List of BW-Maven-Plugin Properties](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/List-of-BW-Maven-Plugin-Properties)
 
 
 ## Help & Contribute
