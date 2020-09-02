@@ -31,7 +31,7 @@ _**Following properties are available from BW Maven Plugin 2.3.0**_
 <br>mvn site -DshowFailureDetails=true
 
 
-<br>This property can be used along with "**test**" and "**site**" goal <br>
+<br>This property can be used along with "**test**" and "**site**" goal. Set to `true` by default from 2.7.1 onwards. <br>
 
 # 4. testSuiteName
 "testSuiteName" is used to run the Test Suite.Provide the test suite name as a value to the property while running the "test" goal
