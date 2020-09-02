@@ -1,10 +1,10 @@
-Welcome to the TIBCO BusinessWorks 6.x Maven Plugin wiki!
+Welcome to the TIBCO BusinessWorks™ 6.x Maven Plugin wiki!
 
 ## Getting Started
 
-[Steps for TIBCO ActiveMatrix BusinessWorks™](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Steps-For-TIBCO-ActiveMatrix-BusinessWorks)
+[Steps to Mavenize TIBCO ActiveMatrix BusinessWorks™ Application](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Steps-For-TIBCO-ActiveMatrix-BusinessWorks)
 
-[Building-applications-for-TIBCO-BusinessWorks-Container-Edition](
+[Building applications for TIBCO BusinessWorks Container Edition](
 https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Building-applications-for-TIBCO-BusinessWorks-Container-Edition)
 
  * [Docker + Kubernetes/Openshift](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Building-applications-for-TIBCO-BusinessWorks-Container-Edition-in-Docker-and-Kubernetes-or--Openshift)
@@ -43,6 +43,8 @@ https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Building-applications-for
 ## Help & Contribute
 
 [Help](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Help)
+
+[Troubleshooting](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Troubleshooting)
 
 [Release Notes](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Release-Notes)
 

@@ -1,7 +1,17 @@
+* **Configure Maven Installation and local m2 repo location in Eclipse**
+<br> In Eclipse, Navigate to `Window->Preferences->Maven->Installation`. Click on "Add" button and provide maven installation location.
+<br>
+[[images/maven_installation.png]]
+<br> Select `User Settings` and provide local M2 repo location if it is not configured at default location.
+<br>
+[[images/m2_repo_location.png]]
+
 * **Enable debug logs while running maven command**
 <br> Use -X flag 
 <br>`mvn -X <commands>`
 <br> Select "Debug output" option in Maven Run\Debug Configuration
+<br>
+[[images/debug_output.png]]
 
 * **BW Unit test debug logging**
 Add below loggers in `<TIBCO-HOME>\bw\6.x\config\design\logback\logback.xml`
@@ -37,3 +47,7 @@ Add below loggers in `<TIBCO-HOME>\bw\6.x\config\design\logback\logback.xml`
         </configuration>
 </plugin>
 ```
+
+* **Maven install command failure**
+<br>_Issue_ : Maven install command failing with error - `Error injecting: private org.eclipse.aether.spi.log.Logger org.apache.maven.repository.internal.DefaultVersionResolver.logger`
+<br> _Resolution_ : The eclipse m2e plugin is embedded with maven version 3.3.3 by default. Please use maven version 3.6.x and above.

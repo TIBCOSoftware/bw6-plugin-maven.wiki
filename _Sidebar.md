@@ -20,6 +20,7 @@
 
 **Help & Contribute**
  * [Help](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Help)
+ * [Troubleshooting](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Troubleshooting)
  * [Plugin Build steps](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Build)
  * [Release Notes](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Release-Notes)
  * [Release Compatibility Guide](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/BW-Release-Compatibility-Guide)
