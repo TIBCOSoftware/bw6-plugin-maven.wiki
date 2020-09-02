@@ -1,4 +1,30 @@
-# Accessing Shared Modules without importing them in the workspace
+# Shared Modules with Maven
+When shared module project is present in the workspace
+
+## Step 1
+
+Create an application project "Sample" and a shared Module "logging". Refer subprocess from the shared module in your application module.
+
+## Step 2
+
+Generate POM for your Application by right clicking on the Application and choosing the 'Generate POM for Application' menu item. The wizard should list down all the shared modules referenced by the application.
+
+[[images/SharedModuleNormal.png]]
+
+The parent project pom.xml should list down all the modules as below -
+
+```xml
+<modules>
+    <module>../Logging</module>
+    <module>../Sample.module</module>
+    <module>../Sample</module>
+</modules>
+```
+
+If a new shared module is added after mavenizing the project. You can launch 'Generate POM for Application' wizard again to regenerate pom.xml files.
+
+# External Shared Modules with Maven
+Accessing Shared Modules without importing them in the workspace
 
 > This feature is only supported from BW 6.4.2 and BWCE 2.3.2. You will need the Studio from these versions. Earlier versions do not support this feature
 
