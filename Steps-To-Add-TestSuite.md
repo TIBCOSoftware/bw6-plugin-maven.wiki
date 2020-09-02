@@ -39,14 +39,16 @@ This section assumes you have already added the unit testing for the BW Project 
 ## Running Test Suite
 
 1. To run the Test Suite, use property "testSuiteName" to pass the test suite name while running the "test" goal.
-<br>For Example:
-<br> test -DtestSuiteName=%Test Suite Name%
-<br> test -DtestSuiteName=ActivityAssertionTestSuite.bwts       
+<br>Command -
+<br> `test -DtestSuiteName=<Test Suite Name>`
+<br> Example -
+<br> `test -DtestSuiteName=ActivityAssertionTestSuite.bwts`       
 		
    User can Run mutiple test suite in sequence by proving the Test Suite names seperate by "/".
-   <br>For Example: 
-   <br>test -DtestSuiteName=%TestSuiteName1%/%TestSuiteName2%
-   <br>test -DtestSuiteName=ActivityAssertionTestSuite.bwts/FaultTestSuite.bwts
+   <br>Command : 
+   <br>`test -DtestSuiteName=<Test Suite Name 1>/<Test Suite Name 2>`
+   <br> Example :
+   <br>`test -DtestSuiteName=ActivityAssertionTestSuite.bwts/FaultTestSuite.bwts`
 
 
    [[images/TestSuite6.jpg]]
