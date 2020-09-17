@@ -88,3 +88,13 @@ Retry count is used to check the application state while starting the applicatio
 **Issue :** Maven install command failing with error - `Error injecting: private org.eclipse.aether.spi.log.Logger org.apache.maven.repository.internal.DefaultVersionResolver.logger`
 
 **Resolution :** The eclipse m2e plugin is embedded with maven version 3.3.3 by default. Please use maven version 3.6.x and above.
+
+## Plugin execution not covered by lifecycle configuration
+
+```
+Plugin execution not covered by lifecycle configuration: org.codehaus.mojo:properties-maven-plugin:1.0.0:read-project-properties 
+(execution: default, phase: initialize)
+```
+
+**Resolution :** This is known behavior in eclipse m2e plugin. Please refer - https://www.eclipse.org/m2e/documentation/m2e-execution-not-covered.html#execute-plugin-goal
+<br>You can use eclipse quick fix option to generate lifecycle mapping metadata and then replace `<ignore/>` action with `<execute/>`
