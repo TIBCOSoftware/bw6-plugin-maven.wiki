@@ -3,9 +3,9 @@ Please follow below steps to use Custom XPath Function(CXF) with BW -
 
 ## Step 1 : Create Custom XPath Function Project and BW Application
 
-- Follow the steps at TIBCO BW6 Documentation to create Custom XPath Project - [Creating Custom XPath Functions](https://docs.tibco.com/pub/activematrix_businessworks/6.5.0/doc/html/GUID-33FE3341-BB9B-44DD-A831-FC9ED96E99C1.html)
+- Follow the steps at TIBCO BW6 Documentation to create Custom XPath Project - [Creating Custom XPath Functions](https://docs.tibco.com/pub/activematrix_businessworks/6.6.1/doc/html/GUID-33FE3341-BB9B-44DD-A831-FC9ED96E99C1.html)
 
-- [Using Custom XPath Functions at Design time and Runtime](https://docs.tibco.com/pub/activematrix_businessworks/6.5.0/doc/html/GUID-13795D07-F63C-4B27-8A6B-9E620A74BB16.html)
+- [Using Custom XPath Functions at Design time and Runtime](https://docs.tibco.com/pub/activematrix_businessworks/6.6.1/doc/html/GUID-13795D07-F63C-4B27-8A6B-9E620A74BB16.html)
 
 - Create Sample BW Application which is using the Custom XPath Function created above.
 
