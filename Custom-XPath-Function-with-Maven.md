@@ -52,7 +52,7 @@ Example - `mvn install:install-file -Dfile=C:\tibco\bw\6.6\system\shared\com.tib
 ```
 - Create bwutdev.properties file.
 
-In your user home directory, create `bwutdev.properties` file (example - on windows, C:\Users\<user>\bwutdev.properties.
+In your user home directory, create `bwutdev.properties` file (example - on windows, `C:\Users\<user>\bwutdev.properties`
 
 Add your XPath function project entry in the file.
 
