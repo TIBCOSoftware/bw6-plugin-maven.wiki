@@ -46,3 +46,6 @@ User can Run mutiple test suite in sequence by proving the Test Suite names sepe
  <br>mvn test -DtestSuiteName=ActivityAssertionTestSuite.bwts/FaultTestSuite.bwts
 
 <br>This property can be used along with "**test**" and "**site**" goal <br>
+
+---
+Please refer [Troubleshooting](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Troubleshooting) page for more properties.
