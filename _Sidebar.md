@@ -8,7 +8,7 @@
  * [Add Process Diagram in EAR](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Steps-to-add-Process-Diagram-in-EAR)
  * [BW Design Utility Goals](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Running-BW-Design-Utility-Goal)
  * [CI/CD using Jenkins](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Basic-Steps-for-CI-CD-using-Jenkins)
- * [Custom XPath Function with Maven](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Custom-XPath-Function-with-Maven)
+ * [Custom XPath Function](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Custom-XPath-Function-with-Maven)
 
 **Unit Testing**
  * [Primitive Assertion](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/UnitTesting)
