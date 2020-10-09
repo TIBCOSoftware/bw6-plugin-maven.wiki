@@ -72,3 +72,4 @@ CXFDemo=bin,target/classes
 
 - To generate an EAR, Provide maven goal `clean package`.
 
+> Note - Using Custom XPath function as maven dependency is not supported.
