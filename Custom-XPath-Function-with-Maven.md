@@ -64,7 +64,7 @@ CXFDemo=bin,target/classes
 
 > Note - Your BW application should have unit tests defined. Please refer [Unit Testing](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki#unit-testing) section on the Wiki.
 
-> Note - TIBCO_HOME and BW_HOME properties should be provided in pom.xml.
+> Note - `tibco.home` and `bw.home` properties should be provided in application pom.xml.
 
 - Create new Maven Run configuration. Select BW application parent project as base directory.
 
