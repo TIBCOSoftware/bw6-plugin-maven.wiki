@@ -98,3 +98,18 @@ Plugin execution not covered by lifecycle configuration: org.codehaus.mojo:prope
 
 **Resolution :** This is known behavior in eclipse m2e plugin. Please refer - https://www.eclipse.org/m2e/documentation/m2e-execution-not-covered.html
 <br>You can use eclipse quick fix option to generate lifecycle mapping metadata and then replace `<ignore/>` action with `<execute/>`
+
+## Installation Error - Result : 13
+```
+[exec] An error has occurred. See the log file
+[exec] C:\tibco\studio\4.0\eclipse\configuration\1605543239240.log
+[exec] Result: 13
+```
+
+**Resolution :** Check Java version. It should be 64-Bit. Java 1.8 (64-Bit) is recommended.
+
+## Failure to find com.tibco.plugins:com.tibco.bw.palette.shared:jar:6.1.100 in https://repo.maven.apache.org/maven2 was cached in the local repository
+
+**Resilution : ** Please refer - 
+- https://support.tibco.com/s/article/Error-Missing-artifact-com-tibco-plugins-com-tibco-bw-palette-shared-jar-6-1-100-after-generating-for-application
+- Please check settings.xml as mentioned in #396
