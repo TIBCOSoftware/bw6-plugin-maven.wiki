@@ -110,6 +110,11 @@ Plugin execution not covered by lifecycle configuration: org.codehaus.mojo:prope
 
 ## Failure to find com.tibco.plugins:com.tibco.bw.palette.shared:jar:6.1.100 in https://repo.maven.apache.org/maven2 was cached in the local repository
 
-**Resilution : ** Please refer - 
+**Resolution :** Please refer - 
 - https://support.tibco.com/s/article/Error-Missing-artifact-com-tibco-plugins-com-tibco-bw-palette-shared-jar-6-1-100-after-generating-for-application
 - Please check settings.xml as mentioned in #396
+
+## Error 403 while using external profile URL from Gitlab
+
+**Resolution :** The plugin is using "user-agent: Java/1.8.0_41" (via apache commons) which is rejected by Gitlab. You can override that by executing maven goal as below -
+```mvn clean install -Dhttp.agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/86.0.4240.183 Safari/537.36"```
