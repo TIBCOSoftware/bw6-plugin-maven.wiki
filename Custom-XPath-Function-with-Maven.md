@@ -40,6 +40,8 @@ To install execute command -
 
 Example - `mvn install:install-file -Dfile=C:\tibco\bw\6.6\system\shared\com.tibco.xml.cxf.common_1.3.600.001.jar -DgroupId=com.tibco.plugins -DartifactId=com.tibco.xml.cxf.common -Dversion=1.3.600 -Dpackaging=jar`
 
+Add below pom dependency in custom xpath function project pom.xml
+
 ```xml
 <dependencies>
   	<dependency>
