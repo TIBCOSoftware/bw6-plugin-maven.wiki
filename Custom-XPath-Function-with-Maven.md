@@ -61,6 +61,7 @@ Add your XPath function project entry in the file.
 ```
 CXFDemo=bin,target/classes
 ```
+> Note - From 2.8.0 onwards, this step is optional. Plugin will generate `dev.properties` file. However, if needed, you can override same by providing `bwutdev.properties` file as mentioned above.
 
 ## Step 3 : Running Unit Tests & Package
 
