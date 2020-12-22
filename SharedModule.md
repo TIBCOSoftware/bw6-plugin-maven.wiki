@@ -29,12 +29,21 @@ Accessing Shared Modules without importing them in the workspace
 > This feature is only supported from BW 6.4.2 and BWCE 2.3.2. You will need the Studio from these versions. Earlier versions do not support this feature
 
 ## Step 1
+Create new Shared Module project - "LoggingModule". Right Click, Select option "Generate POM for Shared Module". It will mavenize the project and generates pom.xml for the shared module.
+
+## Step 2 
+Create new "Run\Debug Configuration" for Maven. Select shared module project and execute "clean install" goal. This will install the shared module in local .m2 repository.
+
+## Step 3
+Open new eclipse workspace. Create new application project.
+
+## Step 4
 
 Generate POM for your Application by right clicking on the Application and choosing the 'Generate POM for Application' menu item.
 
 [[images/GeneratePom.png]]
 
-## Step 2
+## Step 5
 
 Open the **Application Module** pom.xml and add the shared module dependency which is present in your **local maven repository**. In this example I have a LoggingModule jar file which is in my `~/.m2/repository` folder
 
