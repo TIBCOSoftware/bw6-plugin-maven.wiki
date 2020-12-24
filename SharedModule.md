@@ -1,3 +1,6 @@
+* [Shared Modules with Maven Plugin](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/SharedModule#shared-modules-with-maven)
+* [External Shared Modules with Maven Plugin](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/SharedModule#external-shared-modules-with-maven)
+---
 # Shared Modules with Maven
 When shared module project is present in the workspace
 
