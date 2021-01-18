@@ -78,7 +78,11 @@ This section assumes you have already opened the demo project as described above
 
 [[images/test_input11.png]]
 
-Note, you don’t have to save the process after adding test inputs and assertions
+> Note : From BW 6.7.0 & Maven plugin 2.8.0 onwards, you can provide external XML file for Start activity mocking input.
+
+[[images/startinputxmlfile.png]]
+
+> Note : you don’t have to save the process after adding test inputs and assertions
 
 5.	Right-click on the End activity and choose Add Test -> Add Input, then click on the Tests tab under Properties and expand AssertType+ and $End-input (i.e. both sides of the mapper):
 
