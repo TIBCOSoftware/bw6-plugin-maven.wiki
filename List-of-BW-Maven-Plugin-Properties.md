@@ -60,5 +60,25 @@ The path of same .properties file needs to be passed to the "customArgEngine" pr
  
 Note: In case of relative path user need to keep properties file in Application Project.
 
+# 6. skipInitMainProcessActivities
+"skipInitMainProcessActivities" is used to skip init for all main process activities .
+### Values:
+     true:  It will skip init for all main process activities.
+     false: It will initiate the main process activities.
+### Example:
+ >mvn test -DskipInitMainProcessActivities=true
+<br>mvn site -DskipInitMainProcessActivities=false
+
+# 7. skipInitAllNonTestProcessActivities
+"skipInitAllNonTestProcessActivities" is used to skip init for all non unit test process activities .
+### Values:
+     true:  It will skip init for all non unit test process activities.
+     false: It will initiate all non unit test process activities.
+### Example:
+ >mvn test -DskipInitAllNonTestProcessActivities=true
+<br>mvn site -DskipInitAllNonTestProcessActivities=false
+
+
+
 ---
 Please refer [Troubleshooting](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Troubleshooting) page for more properties.
