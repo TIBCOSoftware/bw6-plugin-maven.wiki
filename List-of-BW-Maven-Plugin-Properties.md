@@ -48,15 +48,15 @@ User can Run mutiple test suite in sequence by proving the Test Suite names sepe
 <br>This property can be used along with "**test**" and "**site**" goal <br>
 
 # 5. customArgEngine
-"customArgEngine" property has been provided to pass the custom argument properties file while starting the BW Engine.
-User needs to create a properties file which will have the list of custom arguments in the form of -Dkey=value.
-The path of same properties file needs to be passed to the "customArgEngine" property.
+"customArgEngine" property has been provided to pass the custom argument property file while starting the BW Engine.
+User needs to create a .properties file which will have the list of custom arguments in the form of -Dkey=value.
+The path of same .properties file needs to be passed to the "customArgEngine" property.
 
 ### Example:
 >mvn test -DcustomArgEngine="D:\Issues\customArgEngine\sample.properties"
  where sample.properties file has the list of custom arguments.
  
- The support has been provided for Absolute Path,Relative path and URL based file path.
+ The support has been provided for Absolute Path, Relative path and URL based file path.
  
 Note: In case of relative path user need to keep properties file in Application Project.
 
