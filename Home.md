@@ -23,6 +23,8 @@ https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Building-applications-for
 
 [Custom XPath Function with Maven](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Custom-XPath-Function-with-Maven)
 
+[Deploy Shared Module on remote Repository](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/DeployShareModuleOnRemoteRepo)
+
 
 ## Unit Testing
 
