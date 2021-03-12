@@ -1,10 +1,10 @@
 
-# Deploy Shared Module on remote repository
+# Deploy Shared Module on Remote Repository
 
 
 ## Step 1
 
-Import or Create the shared module which you want to publish on remote repository.
+Import or Create shared module which you want to publish on remote repository.
 
 ## Step 2
 
@@ -14,24 +14,27 @@ Right click on Shared Module and select "Generate POM for Shared module" option.
 
 Add the remote repository details in generated shared module POM in the following format:
 
-<distributionManagement>
-    <snapshotRepository>
-    <id>test-repo</id>
-    <url>http://nexus.test.com/nexus/content/repositories/releases/</url>
-    </snapshotRepository>
-  </distributionManagement>
+`<distributionManagement>`<br>
+    `<snapshotRepository>`<br>
+    `<id>test-repo</id>`<br>
+    `<url>http://nexus.test.com/nexus/content/repositories/releases/</url>`<br>
+    `</snapshotRepository>`<br>
+  `</distributionManagement>`
   
+
+where `<id>` is the remote repository id and `<url>` is the remote repository url
+
  ## Step 4
  
-Mention the same id and credentials details in settigs.xml present in .m2 repository.Create settings.xml if it is not present.
+Mention the repository id and credential details in settigs.xml present in .m2 repository. Create settings.xml if it is not present. Make sure the repository id is same in settings.xml and pom.xml
 
-<servers>
-        <server>
-            <id>test-repo</id>
-            <username>$usename</username>
-            <password>$password</password>
-        </server>
-		</servers>
+`<servers>`<br>
+        `<server>`<br>
+            `<id>test-repo</id>`<br>
+            `<username>$usename</username>`<br>
+            `<password>$password</password>`<br>
+        `</server>`<br>
+		`</servers>`
 
  
 
