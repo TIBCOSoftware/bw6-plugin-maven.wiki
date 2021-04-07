@@ -14,10 +14,11 @@ All Prerequisites should be installed on the same machine.
 ## Running "bwdesignUtility" goal
 This section assumes that the user already has BW Unit Test Project with POM generated includes valid Tibco Home and BW Home
  
-1. Navigate to BW unit test parent project workspace and open the command prompt or Git Bash
-2. To validate BW project run the "bwdesignUtility" goal by passing the "commandName" argument with value "validate" in a following way:
+ 1. Navigate to BW unit test parent project workspace and open the command prompt or Git Bash
+## Validate BW project 
+  <br>2.To validate BW project run the "bwdesignUtility" goal by passing the "commandName" argument with value "validate" in a following way:
   <br> **_mvn com.tibco.plugins:bw6-maven-plugin:bwdesignUtility -DcommandName=validate_**
-<br>This will validate the BW project
+  <br>This will validate the BW project
 
 ```
 Microsoft Windows [Version 10.0.18362.657]
@@ -92,7 +93,8 @@ bwdesign>
 
 ```
 
-3. To generate the process diagram for the project enter "bwdesignUtility" goal by passing the commandName argument with value "gen_diagrams" in the following way:
+## Generate Process Diagram
+<br>3. To generate the process diagram for the project enter "bwdesignUtility" goal by passing the commandName argument with value "gen_diagrams" in the following way:
 <br>   **_mvn com.tibco.plugins:bw6-maven-plugin:bwdesignUtility -DcommandName=gen_diagrams_** 
 <br> This will generate a process diagram in "resources" folder of BW application project.
 
@@ -153,7 +155,8 @@ bwdesign>
 [INFO] ------------------------------------------------------------------------
 
 ```
-4. To generate Manifest JSON from the project whose Deployment Target is TibcoCloud  enter "bwdesignUtility" goal by passing the commandName argument with value "generate_manifest_json" in the following way:
+## Generate Manifest JSON
+<br>4. To generate Manifest JSON from the project whose Deployment Target is TibcoCloud  enter "bwdesignUtility" goal by passing the commandName argument with value "generate_manifest_json" in the following way:
 <br>   **_mvn com.tibco.plugins:bw6-maven-plugin:bwdesignUtility -DcommandName=generate_manifest_json_** 
 <br> This will generate Manifest JSON file in BW application project.
 > This goal will be available from version 2.8.1 onwards
