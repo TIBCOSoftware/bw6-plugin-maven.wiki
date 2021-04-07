@@ -16,7 +16,7 @@ This section assumes that the user already has BW Unit Test Project with POM gen
  
 1. Navigate to BW unit test parent project workspace and open the command prompt or Git Bash
 2. To validate BW project run the "bwdesignUtility" goal by passing the "commandName" argument with value "validate" in a following way:
-  <br> **_mvn com.tibco.plugins:bw6-maven-plugin:bwdesignUtility -DcommandName=validate_**. 
+  <br> **_mvn com.tibco.plugins:bw6-maven-plugin:bwdesignUtility -DcommandName=validate_**
 <br>This will validate the BW project
 
 ```
@@ -93,7 +93,7 @@ bwdesign>
 ```
 
 3. To generate the process diagram for the project enter "bwdesignUtility" goal by passing the commandName argument with value "gen_diagrams" in the following way:
-<br>   **_mvn com.tibco.plugins:bw6-maven-plugin:bwdesignUtility -DcommandName=gen_diagrams_** .
+<br>   **_mvn com.tibco.plugins:bw6-maven-plugin:bwdesignUtility -DcommandName=gen_diagrams_** 
 <br> This will generate a process diagram in "resources" folder of BW application project.
 
 ```
@@ -153,8 +153,13 @@ bwdesign>
 [INFO] ------------------------------------------------------------------------
 
 ```
+4. To generate Manifest JSON from the project whose Deployment Target is TibcoCloud  enter "bwdesignUtility" goal by passing the commandName argument with value "generate_manifest_json" in the following way:
+<br>   **_mvn com.tibco.plugins:bw6-maven-plugin:bwdesignUtility -DcommandName=generate_manifest_json_** 
+<br> This will generate Manifest JSON file in BW application project.
+> This goal will be available from version 2.8.1 onwards
 
-4. To  validate BW project and generate process diagram for BW project sequentially, run the  "bwdesignUtility" command without passing an argument "commandName"
+
+5. To  validate BW project, To generate generate process diagram  and the Manifest JSON for BW project sequentially, run the  "bwdesignUtility" command without passing an argument "commandName"
 >mvn com.tibco.plugins:bw6-maven-plugin:bwdesignUtility
 
 
