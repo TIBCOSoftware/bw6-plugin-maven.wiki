@@ -6,6 +6,7 @@ It is provided as a sample plug-in to support use-cases of integrating TIBCO Bus
 
 * Maven should be installed on the Machine. M2_HOME should be set. The Maven Executable should be available in the Path. This can be confirmed by running the command mvn -version from Terminal/Command Prompt.
 * TIBCO BusinessWorks™ Container Edition should be installed.
+* Configure Maven Installation Version in studio using the steps given in the link https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Troubleshooting#configure-maven-installation-and-local-m2-repo-location-in-eclipse
 
  **INSTALLATION**
 
