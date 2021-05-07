@@ -78,6 +78,13 @@ Note: In case of relative path user need to keep properties file in Application 
  >mvn test -DskipInitAllNonTestProcessActivities=true
 <br>mvn site -DskipInitAllNonTestProcessActivities=false
 
+# 8. startOnDeploy
+If user does not want to auto start application after deployment then this flag can be used. By default the value of "startOnDeploy" is "true"
+### Values:
+     true:  It will auto start application after deployment.
+     false: It won't auto start application after deployment.
+### Example:
+ >mvn install-DstartOnDeploy=false
 
 
 ---
