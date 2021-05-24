@@ -25,6 +25,8 @@ https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Building-applications-for
 
 [Deploy Shared Module on Remote Repository](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Deploy-Shared-Module-On-Remote-Repository)
 
+[TCI Deployment using Maven Plugin](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/TCI-Deployment-via-Maven-Plugin)
+
 
 ## Unit Testing
 

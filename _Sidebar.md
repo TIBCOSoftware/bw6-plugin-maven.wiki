@@ -10,6 +10,7 @@
  * [CI/CD using Jenkins](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Basic-Steps-for-CI-CD-using-Jenkins)
  * [Custom XPath Function](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Custom-XPath-Function-with-Maven)
  * [Deploy Shared Module on Remote Repository](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Deploy-Shared-Module-On-Remote-Repository)
+ * [TCI Deployment using Maven Plugin](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/TCI-Deployment-via-Maven-Plugin)
 
 **Unit Testing**
  * [Primitive Assertion](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/UnitTesting)
