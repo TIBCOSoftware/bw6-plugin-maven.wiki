@@ -8,23 +8,23 @@ Please follow below steps to use Custom XPath Function(CXF) with BW - 6.8.0 and 
 - [Using Custom XPath Functions at Design time and Runtime](https://docs.tibco.com/pub/activematrix_businessworks/6.6.1/doc/html/GUID-13795D07-F63C-4B27-8A6B-9E620A74BB16.html)
 
 
-## Step 1
+## Step 2
 In the attached image "cxfpro" is the Custom XPath Project. Right-Click on the project, Select the option "Generate POM for CXF Project". It will mavenize the project and generates pom.xml for the CXF Project.
 [[images/gpom.png]]
 
-## Step 2 
+## Step 3 
 Create new "Run\Debug Configuration" for Maven. Select CXF Project and execute "clean install" goal. This will install the CXF Project in local .m2 repository.
 
-## Step 3
+## Step 4
 Open new eclipse workspace. Create new application project.
 
-## Step 4
+## Step 5
 
 Generate POM for your Application by right clicking on the Application and choosing the 'Generate POM for Application' menu item.
 
 [[images/appPOM.png]]
 
-## Step 5
+## Step 6
 
 Open the **Application Module** pom.xml and add the shared module dependency which is present in your **local maven repository**. In this example I have a CXFPRO jar file which is in my `~/.m2/repository` folder
 
@@ -35,5 +35,5 @@ Open the **Application Module** pom.xml and add the shared module dependency whi
 You should now see the CXF Project in the Studio *Project Explorer*. Note the different icon for the project which indicates that the CXF Project is referenced and not in the workspace.
 
 [[images/importedCXF.png]]
-## Step 3 : Running Unit Tests & Package
+
 
