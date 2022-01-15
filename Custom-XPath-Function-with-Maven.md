@@ -7,12 +7,9 @@ Please follow below steps to use Custom XPath Function(CXF) with BW -
 
 - [Using Custom XPath Functions at Design time and Runtime](https://docs.tibco.com/pub/activematrix_businessworks/6.6.1/doc/html/GUID-13795D07-F63C-4B27-8A6B-9E620A74BB16.html)
 
-- Create Sample BW Application which is using the Custom XPath Function created above.
-
-[[images/cxf1.png]]
 
 ## Step 1
-Create new Custom XPath Project  - "cxfpro". Right Click, Select option "Generate POM for CXF Project". It will mavenize the project and generates pom.xml for the CXF Project.
+In the attached image "cxfpro" is the Custom XPath Project. Right-Click on the project, Select the option "Generate POM for CXF Project". It will mavenize the project and generates pom.xml for the CXF Project.
 [[images/gpom.png]]
 
 ## Step 2 
@@ -39,14 +36,4 @@ You should now see the CXF Project in the Studio *Project Explorer*. Note the di
 
 [[images/importedCXF.png]]
 ## Step 3 : Running Unit Tests & Package
-
-> Note - Your BW application should have unit tests defined. Please refer [Unit Testing](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki#unit-testing) section on the Wiki.
-
-> Note - `tibco.home` and `bw.home` properties should be provided in application pom.xml.
-
-- Create new Maven Run configuration. Select BW application parent project as base directory.
-
-- Provide maven goal `clean test`.
-
-- To generate an EAR, Provide maven goal `clean package`.
 
