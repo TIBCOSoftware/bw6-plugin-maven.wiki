@@ -1,5 +1,5 @@
 # Custom XPath Function with Maven
-Please follow below steps to use Custom XPath Function(CXF) with BW -
+Please follow below steps to use Custom XPath Function(CXF) with BW - 6.8.0 and BWCE 2.7.1 and Maven Plugin 2.9.1
 
 ## Step 1 : Create Custom XPath Function Project and BW Application
 
