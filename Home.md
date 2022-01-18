@@ -44,6 +44,10 @@ https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Building-applications-for
 
 [List of BW-Maven-Plugin Properties](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/List-of-BW-Maven-Plugin-Properties)
 
+[Steps to add Mock Input to the Process Starter](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Steps-to-Add-Mock-Input)
+
+Steps-to-Add-Mock-Input.md
+
 
 ## Help & Contribute
 
