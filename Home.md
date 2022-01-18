@@ -46,7 +46,11 @@ https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Building-applications-for
 
 [Steps to add Mock Input to the Process Starter](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Steps-to-Add-Mock-Input)
 
-Steps-to-Add-Mock-Input.md
+[Steps to Add Mock Input to the Operation from SOAP/REST](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Steps-to-Add-Mock-Input-to-the-Operation-from-SOAP-REST)
+
+
+[Steps To Run TestCases From External Shared Module](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Steps-To-Run-TestCases-From-External-Shared-Module)
+
 
 
 ## Help & Contribute
