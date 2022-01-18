@@ -58,7 +58,7 @@ This section assumes that you have already created the demo project which has th
 ##  **Steps to Generate the Mock Input File**
 1. Run the application in debug mode from the Business studio.
 2. Select the "Output" tab from the Job Data for Process Starter for which we need to generate the mock input file 
-3. Right click on the activity Name in Output tab and copy the data by selecting the option "Copy Variables"
+3. Right click on the activity Name in Output tab and copy the data by selecting the option "Copy Values"
 
 [[images/copyValues.jpg]]
 
