@@ -1,5 +1,5 @@
-* [Custom XPath Project with Maven Plugin](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/SharedModule#shared-modules-with-maven)
 * [External Custom XPath Project with Maven Plugin](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Custom-XPath-Function-with-Maven#external-custom-xpath-function-with-maven)
+* [Custom XPath Project with Maven Plugin](https://github.com/TIBCOSoftware/bw6-plugin-maven/wiki/Custom-XPath-Function-with-Maven#custom-xpath-function-with-maven)
 
 
 # External Custom XPath Function with Maven
