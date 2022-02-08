@@ -37,6 +37,7 @@ The parent project pom.xml should list down all the modules as below -
 
 - Add cxf common extension dependency in Custom XPath Function project pom.xml
 > Note - This step is not required for BW 6.8.0/ BWCE 2.7.0 onwards.
+
 > Note - The dependency artifact version is depend on BW version you are using. 
 
 To install execute command - 
