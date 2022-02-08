@@ -36,7 +36,7 @@ The parent project pom.xml should list down all the modules as below -
 ```
 
 - Add cxf common extension dependency in Custom XPath Function project pom.xml
-
+> Note - This step is not required for BW 6.8.0/ BWCE 2.7.0 onwards.
 > Note - The dependency artifact version is depend on BW version you are using. 
 
 To install execute command - 
@@ -44,7 +44,7 @@ To install execute command -
 
 Example - `mvn install:install-file -Dfile=C:\tibco\bw\6.6\system\shared\com.tibco.xml.cxf.common_1.3.600.001.jar -DgroupId=com.tibco.plugins -DartifactId=com.tibco.xml.cxf.common -Dversion=1.3.600 -Dpackaging=jar`
 
-Add below pom dependency in custom xpath function project pom.xml
+- Add below pom dependency in custom xpath function project pom.xml
 
 ```xml
 <dependencies>
