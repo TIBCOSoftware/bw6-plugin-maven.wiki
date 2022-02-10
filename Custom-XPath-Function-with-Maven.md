@@ -105,14 +105,15 @@ Open the Application Module pom.xml and add the CXF Project dependency which is 
 
 Save your pom.xml
 
-You should now see the CXF Project in the Studio Project Explorer. Note the different icon for the project which indicates that the CXF Project is referenced and not in the workspace.
+You should now see the CXF Project in the Studio Project Explorer. Note the different icon for the project which indicates that the CXF Project is referenced and not in the workspace. Right click on CXF Project and choose "Install CXF Project" to start using Custom Functions in the BW project.
 
 [[images/importedCXF.png]]
 
-Step 3 : Running Unit Tests & Package
-Note - Your BW application should have unit tests defined. Please refer Unit Testing section on the Wiki.
+## Step 5 
+Running Unit Tests & Package
+> Note - Your BW application should have unit tests defined. Please refer Unit Testing section on the Wiki.
 
-Note - tibco.home and bw.home properties should be provided in application pom.xml.
+> Note - tibco.home and bw.home properties should be provided in application pom.xml.
 
 Create new Maven Run configuration. Select BW application parent project as base directory.
 
