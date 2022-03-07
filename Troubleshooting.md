@@ -118,3 +118,9 @@ Plugin execution not covered by lifecycle configuration: org.codehaus.mojo:prope
 
 **Resolution :** The plugin is using "user-agent: Java/1.8.0_41" (via apache commons) which is rejected by Gitlab. You can override that by executing maven goal as below -
 ```mvn clean install -Dhttp.agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/86.0.4240.183 Safari/537.36"```
+
+## Installation Error - HTTP Server Unknown HTTP Response Code (301):http://download.eclipse.org/releases/luna/artifacts.xml
+
+**Resolution :** The eclipse update site `http://download.eclipse.org/releases/luna/` is no longer available, which is causing failure to install Maven plugin versions prior to 2.9.0.
+
+After extracting the installer zip, please replace `http://download.eclipse.org/releases/luna/` with `https://download.eclipse.org/eclipse/updates/4.4/` in `build.xml`.
