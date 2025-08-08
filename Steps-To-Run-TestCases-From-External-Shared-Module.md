@@ -1,12 +1,12 @@
 Steps to Run Test Cases from ESM :
 1. Right click on Parent Project in Which the shared Module added as POM dependency.
-2. Run “mvn test -DrunESMTest= true” goal. This will execute all the test cases from ESM which are added as POM dependencies
+2. Run “mvn test -DrunESMTest=true” goal. This will execute all the test cases from ESM which are added as POM dependencies
 3. To run TestSuite from ESM run the following command:
-   mvn test -DrunESMTest= true -DESMtestSuiteName=”testSuite1.bwts”
+   mvn test -DrunESMTest=true -DESMtestSuiteName=”testSuite1.bwts”
 4. To run Multiple TestSuite run following command:
-mvn test -DrunESMTest= true -DESMtestSuiteName=”testSuite1.bwts/testSuite2.bwts”
+mvn test -DrunESMTest=true -DESMtestSuiteName=”testSuite1.bwts/testSuite2.bwts”
 5. To generate BW Coverage report usefollowing command:
-mvn site -DrunESMTest= true
+mvn site -DrunESMTest=true
 
 Limitation:
 1. If the Test Case from ESM fails while running the Unit Test via approach 2, then the customer needs to import the Shared Module Project into workspace. After that they need to change the fault data  and then publish it in .m2 repo and run the test case again.
