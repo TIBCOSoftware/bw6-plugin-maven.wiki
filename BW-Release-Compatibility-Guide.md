@@ -1,5 +1,6 @@
 | Maven Plugin Version|BusinessWorks Version | Java Version | Maven Version |
 | ------------- | ------------- | ------------- |-----------|
+| v 2.11.1 |BW 6.12.0 HF01 | Java 17 | 3.8.X |
 | v 2.11.0 |BW 6.12.0 | Java 17 | 3.8.X |
 | v 2.10.1   |BW 6.11.0 HF01, BWCE 2.10.0 HF01| Java 17 | 3.8.X |
 | v 2.10.0   |BW 6.11.0, BWCE 2.10.0| Java 17 | 3.8.X |
